@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import datetime as dt
-import re
 import sys
 import unittest
 from pathlib import Path
@@ -12,9 +11,6 @@ from typing import Dict, List, Tuple
 ROOT_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT_DIR))
 
-from scripts.astronomy import compute_sanfu_for_year, get_solar_terms_for_year  # noqa: E402
-from scripts.chinese_lunar import lunar_to_solar, solar_to_lunar  # noqa: E402
-
 CALENDARS_DIR = ROOT_DIR / "calendars"
 
 
@@ -22,7 +18,6 @@ def unfold_ics(raw_bytes: bytes) -> List[str]:
     """Verify CRLF, <=75 octet lines, UTF-8 validity, and return unfolded logical lines."""
     text = raw_bytes.decode("utf-8")
     assert "\r\n" in text, "ICS file must use CRLF line endings"
-    # Ensure no bare LF without preceding CR
     stripped = text.replace("\r\n", "")
     assert "\n" not in stripped and "\r" not in stripped, "ICS file contains bare CR or LF"
 
@@ -109,54 +104,86 @@ class TestGeneratedCalendars(unittest.TestCase):
                 self.assertGreater(d_end, d_start, f"DTEND must be > DTSTART for {ev}")
                 self.assertEqual(ev.get("TRANSP"), "TRANSPARENT")
 
-    def test_china_holidays_2026_2027_exact(self) -> None:
+    def test_china_holidays_continuous_spans_and_main_days(self) -> None:
         _, events = parse_events(CALENDARS_DIR / "china-holidays.ics")
-        by_date = {ev["DTSTART;VALUE=DATE"]: ev["SUMMARY"] for ev in events}
 
-        # 2026 verified official counts: 3+9+3+5+3+3+7 = 33 rest days; 1+2+1+2 = 6 work days
-        rest_2026 = [d for d, s in by_date.items() if d.startswith("2026") and s.startswith("休·")]
-        work_2026 = [d for d, s in by_date.items() if d.startswith("2026") and s.startswith("班·")]
-        self.assertEqual(len(rest_2026), 33)
-        self.assertEqual(
-            sorted(work_2026),
-            ["20260104", "20260214", "20260228", "20260509", "20260920", "20261010"],
-        )
-        self.assertEqual(by_date["20260216"], "休·除夕")
-        self.assertEqual(by_date["20260217"], "休·春节（初一）")
+        rest_spans = [ev for ev in events if ev["SUMMARY"].endswith("(休)")]
+        work_days = [ev for ev in events if ev["SUMMARY"].endswith("(班)")]
+        festivals = [ev for ev in events if not ev["SUMMARY"].endswith(("(休)", "(班)"))]
 
-        # 2027 verified official counts: 3+9+3+5+1+1+7 = 29 rest days; 2+1+2 = 5 work days
-        rest_2027 = [d for d, s in by_date.items() if d.startswith("2027") and s.startswith("休·")]
-        work_2027 = [d for d, s in by_date.items() if d.startswith("2027") and s.startswith("班·")]
-        self.assertEqual(len(rest_2027), 29)
-        self.assertEqual(
-            sorted(work_2027),
-            ["20270131", "20270214", "20270508", "20270926", "20271009"],
-        )
-        self.assertEqual(by_date["20270205"], "休·除夕")
-        self.assertEqual(by_date["20270206"], "休·春节（初一）")
-        self.assertEqual(by_date["20270609"], "休·端午节")
-        self.assertEqual(by_date["20270915"], "休·中秋节")
+        # 7 holidays per year * 2 years = 14 holiday spans
+        self.assertEqual(len(rest_spans), 14)
 
-    def test_china_observances_solar_terms_and_sanfu(self) -> None:
+        # Verify total rest days across continuous spans: 2026 = 33 days, 2027 = 29 days
+        def span_days(ev: Dict[str, str]) -> int:
+            s = dt.datetime.strptime(ev["DTSTART;VALUE=DATE"], "%Y%m%d").date()
+            e = dt.datetime.strptime(ev["DTEND;VALUE=DATE"], "%Y%m%d").date()
+            return (e - s).days
+
+        days_2026 = sum(span_days(ev) for ev in rest_spans if ev["DTSTART;VALUE=DATE"].startswith("2026"))
+        days_2027 = sum(span_days(ev) for ev in rest_spans if ev["DTSTART;VALUE=DATE"].startswith("2027"))
+        self.assertEqual(days_2026, 33)
+        self.assertEqual(days_2027, 29)
+
+        # Every rest span has Apple WORK-HOLIDAY tag; every workday has ALTERNATE-WORKDAY tag
+        for ev in rest_spans:
+            self.assertEqual(ev.get("X-APPLE-SPECIAL-DAY"), "WORK-HOLIDAY")
+        for ev in work_days:
+            self.assertEqual(ev.get("X-APPLE-SPECIAL-DAY"), "ALTERNATE-WORKDAY")
+
+        # Verify exact continuous Spring Festival bars
+        span_map = {(ev["DTSTART;VALUE=DATE"], ev["DTEND;VALUE=DATE"]): ev["SUMMARY"] for ev in rest_spans}
+        self.assertEqual(span_map[("20260215", "20260224")], "春节(休)")
+        self.assertEqual(span_map[("20270205", "20270214")], "春节(休)")
+        self.assertEqual(span_map[("20270609", "20270610")], "端午节(休)")
+        self.assertEqual(span_map[("20270915", "20270916")], "中秋节(休)")
+
+        # Verify individual festival days are marked separately on multi-day holidays
+        fest_map = {(ev["DTSTART;VALUE=DATE"], ev["SUMMARY"]) for ev in festivals}
+        self.assertIn(("20260101", "元旦"), fest_map)
+        self.assertIn(("20260216", "除夕"), fest_map)
+        self.assertIn(("20260217", "春节"), fest_map)
+        self.assertIn(("20260405", "清明节"), fest_map)
+        self.assertIn(("20261001", "国庆节"), fest_map)
+        self.assertIn(("20270205", "除夕"), fest_map)
+        self.assertIn(("20270206", "春节"), fest_map)
+
+        # Verify swapped workdays
+        work_2026 = sorted(ev["DTSTART;VALUE=DATE"] for ev in work_days if ev["DTSTART;VALUE=DATE"].startswith("2026"))
+        work_2027 = sorted(ev["DTSTART;VALUE=DATE"] for ev in work_days if ev["DTSTART;VALUE=DATE"].startswith("2027"))
+        self.assertEqual(work_2026, ["20260104", "20260214", "20260228", "20260509", "20260920", "20261010"])
+        self.assertEqual(work_2027, ["20270131", "20270214", "20270508", "20270926", "20271009"])
+
+    def test_china_observances_no_prefixes_and_exact_dates(self) -> None:
         _, events = parse_events(CALENDARS_DIR / "china-observances.ics")
-        solar_terms = [ev for ev in events if ev["SUMMARY"].startswith("节气·")]
+
+        forbidden_prefixes = ("节气·", "传统·", "数九·", "三伏·", "农历·", "休·", "班·")
+        for ev in events:
+            for prefix in forbidden_prefixes:
+                self.assertFalse(
+                    ev["SUMMARY"].startswith(prefix),
+                    f"Unexpected prefix {prefix!r} in {ev['SUMMARY']!r}",
+                )
+
+        solar_terms = [ev for ev in events if ev.get("CATEGORIES") == "二十四节气"]
         self.assertEqual(len(solar_terms), 48)
 
         summary_by_date: Dict[str, List[str]] = {}
         for ev in events:
             summary_by_date.setdefault(ev["DTSTART;VALUE=DATE"], []).append(ev["SUMMARY"])
 
-        self.assertIn("节气·立春", summary_by_date["20260204"])
-        self.assertIn("节气·冬至", summary_by_date["20261222"])
-        self.assertIn("节气·立春", summary_by_date["20270204"])
-        self.assertIn("节气·春分", summary_by_date["20270321"])
-        self.assertIn("传统·元宵节", summary_by_date["20260303"])
-        self.assertIn("传统·元宵节", summary_by_date["20270220"])
-        self.assertIn("传统·七夕节", summary_by_date["20260819"])
-        self.assertIn("传统·重阳节", summary_by_date["20261018"])
-        self.assertIn("传统·重阳节", summary_by_date["20271008"])
-        self.assertIn("三伏·入伏（初伏）", summary_by_date["20260715"])
-        self.assertIn("三伏·入伏（初伏）", summary_by_date["20270720"])
+        self.assertIn("立春", summary_by_date["20260204"])
+        self.assertIn("冬至", summary_by_date["20261222"])
+        self.assertIn("立春", summary_by_date["20270204"])
+        self.assertIn("春分", summary_by_date["20270321"])
+        self.assertIn("元宵节", summary_by_date["20260303"])
+        self.assertIn("元宵节", summary_by_date["20270220"])
+        self.assertIn("七夕节", summary_by_date["20260819"])
+        self.assertIn("重阳节", summary_by_date["20261018"])
+        self.assertIn("重阳节", summary_by_date["20271008"])
+        self.assertIn("初伏", summary_by_date["20260715"])
+        self.assertIn("初伏", summary_by_date["20270720"])
+        self.assertIn("七九", summary_by_date["20270214"])
 
     def test_international_holidays_key_dates(self) -> None:
         _, events = parse_events(CALENDARS_DIR / "international-holidays.ics")
@@ -164,18 +191,16 @@ class TestGeneratedCalendars(unittest.TestCase):
         for ev in events:
             summary_by_date.setdefault(ev["DTSTART;VALUE=DATE"], []).append(ev["SUMMARY"])
 
-        # Grouped multi-region New Year & Christmas
-        self.assertTrue(any("元旦" in s for s in summary_by_date["20260101"]))
-        self.assertTrue(any("圣诞节" in s for s in summary_by_date["20261225"]))
-        self.assertTrue(any("圣诞节" in s for s in summary_by_date["20271225"]))
-        # Japan Silver Week Citizens' Holiday 2026-09-22
-        self.assertTrue(any("国民休日" in s for s in summary_by_date["20260922"]))
-        # US Thanksgiving 2026-11-26 & 2027-11-25
-        self.assertTrue(any("美国感恩节" in s for s in summary_by_date["20261126"]))
-        self.assertTrue(any("美国感恩节" in s for s in summary_by_date["20271125"]))
-        # Singapore Deepavali
-        self.assertTrue(any("屠妖节" in s for s in summary_by_date["20261108"]))
-        self.assertTrue(any("屠妖节" in s for s in summary_by_date["20271028"]))
+        self.assertTrue(any(s.startswith("元旦(") for s in summary_by_date["20260101"]))
+        self.assertTrue(any(s.startswith("圣诞节(") for s in summary_by_date["20261225"]))
+        self.assertTrue(any(s.startswith("圣诞节(") for s in summary_by_date["20271225"]))
+        self.assertIn("情人节", summary_by_date["20270214"])
+        self.assertIn("建国纪念日(日)", summary_by_date["20270211"])
+        self.assertIn("国民休日(日)", summary_by_date["20260922"])
+        self.assertIn("美国感恩节(美)", summary_by_date["20261126"])
+        self.assertIn("美国感恩节(美)", summary_by_date["20271125"])
+        self.assertIn("屠妖节(新)", summary_by_date["20261108"])
+        self.assertIn("屠妖节(新)", summary_by_date["20271028"])
 
     def test_ynu_calendar_2026_2027_official(self) -> None:
         _, events = parse_events(CALENDARS_DIR / "ynu-calendar.ics")
@@ -183,11 +208,13 @@ class TestGeneratedCalendars(unittest.TestCase):
         for ev in events:
             summary_by_date.setdefault(ev["DTSTART;VALUE=DATE"], []).append(ev["SUMMARY"])
 
-        # 3 semesters * 20 teaching weeks = 60 week markers
-        week_events = [ev for ev in events if "第" in ev["SUMMARY"] and "周" in ev["SUMMARY"] and "期末考试周" not in ev["SUMMARY"]]
+        week_events = [
+            ev
+            for ev in events
+            if "第" in ev["SUMMARY"] and "周" in ev["SUMMARY"] and "期末考试周" not in ev["SUMMARY"]
+        ]
         self.assertEqual(len(week_events), 60)
 
-        # Official 2026-2027 Fall & Spring checkpoints
         self.assertIn("云大·26秋第1周", summary_by_date["20260831"])
         self.assertIn("云大·26级本科新生军训", summary_by_date["20260831"])
         self.assertIn("云大·运动会暨秋季校园超越赛", summary_by_date["20261029"])

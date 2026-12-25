@@ -11,44 +11,31 @@ X-APPLE-CALENDAR-COLOR:#E53935
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:china-holidays-b77f963d67082ed0@siyancart.github.io
+UID:china-holidays-e898e3002f938bd0@siyancart.github.io
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260104
+SUMMARY:元旦(休)
+DESCRIPTION:2026年元旦法定放假安排（2026-01-01 至 2026-01-03，
+ 共3天）\n1月1日（周四）至3日（周六）放假调休，共3天
+ 。1月4日（周日）上班。\n依据：国务院办公厅《关于2026
+ 年部分节假日安排的通知》（国办发明电〔2025〕7号）
+CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:china-holidays-add059f63aa8ddd9@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260101
 DTEND;VALUE=DATE:20260102
-SUMMARY:休·元旦
-DESCRIPTION:2026年元旦法定放假安排（第1/3天）\n1月1日（周
- 四）至3日（周六）放假调休，共3天。1月4日（周日）上
- 班。\n依据：国务院办公厅《关于2026年部分节假日安排
- 的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-5e4c78c836f064a1@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260102
-DTEND;VALUE=DATE:20260103
-SUMMARY:休·元旦假期
-DESCRIPTION:2026年元旦法定放假安排（第2/3天）\n1月1日（周
- 四）至3日（周六）放假调休，共3天。1月4日（周日）上
- 班。\n依据：国务院办公厅《关于2026年部分节假日安排
- 的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-e84e427ee36f7880@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260103
-DTEND;VALUE=DATE:20260104
-SUMMARY:休·元旦假期
-DESCRIPTION:2026年元旦法定放假安排（第3/3天）\n1月1日（周
- 四）至3日（周六）放假调休，共3天。1月4日（周日）上
- 班。\n依据：国务院办公厅《关于2026年部分节假日安排
- 的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
+SUMMARY:元旦
+DESCRIPTION:2026年元旦（农历乙巳(蛇)年冬月十三）\n放假安
+ 排：1月1日（周四）至3日（周六）放假调休，共3天。1月
+ 4日（周日）上班。\n依据：国务院办公厅《关于2026年部
+ 分节假日安排的通知》（国办发明电〔2025〕7号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -57,12 +44,13 @@ UID:china-holidays-d211c73a7755b91e@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260104
 DTEND;VALUE=DATE:20260105
-SUMMARY:班·元旦补班
+SUMMARY:元旦(班)
 DESCRIPTION:2026年元旦调休补班（正常上班日）\n1月1日（周
  四）至3日（周六）放假调休，共3天。1月4日（周日）上
  班。\n依据：国务院办公厅《关于2026年部分节假日安排
  的通知》（国办发明电〔2025〕7号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -71,148 +59,60 @@ UID:china-holidays-486e94008ea1eb57@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260214
 DTEND;VALUE=DATE:20260215
-SUMMARY:班·春节补班
+SUMMARY:春节(班)
 DESCRIPTION:2026年春节调休补班（正常上班日）\n2月15日（农
  历腊月二十八、周日）至23日（农历正月初七、周一）放
  假调休，共9天。2月14日（周六）、2月28日（周六）上班
  。\n依据：国务院办公厅《关于2026年部分节假日安排的
  通知》（国办发明电〔2025〕7号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-68430a7147d855b1@siyancart.github.io
+UID:china-holidays-e879d0e7004f59eb@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260215
-DTEND;VALUE=DATE:20260216
-SUMMARY:休·春节假期
-DESCRIPTION:2026年春节法定放假安排（第1/9天）\n2月15日（农
- 历腊月二十八、周日）至23日（农历正月初七、周一）放
- 假调休，共9天。2月14日（周六）、2月28日（周六）上班
- 。\n依据：国务院办公厅《关于2026年部分节假日安排的
- 通知》（国办发明电〔2025〕7号）
+DTEND;VALUE=DATE:20260224
+SUMMARY:春节(休)
+DESCRIPTION:2026年春节法定放假安排（2026-02-15 至 2026-02-23，
+ 共9天）\n2月15日（农历腊月二十八、周日）至23日（农历
+ 正月初七、周一）放假调休，共9天。2月14日（周六）、2
+ 月28日（周六）上班。\n依据：国务院办公厅《关于2026年
+ 部分节假日安排的通知》（国办发明电〔2025〕7号）
 CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-8a77e2c330959fae@siyancart.github.io
+UID:china-holidays-9246f63302832981@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260217
-SUMMARY:休·除夕
-DESCRIPTION:2026年春节法定放假安排（第2/9天）\n2月15日（农
- 历腊月二十八、周日）至23日（农历正月初七、周一）放
- 假调休，共9天。2月14日（周六）、2月28日（周六）上班
- 。\n依据：国务院办公厅《关于2026年部分节假日安排的
- 通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
+SUMMARY:除夕
+DESCRIPTION:2026年除夕（农历乙巳(蛇)年腊月廿九）\n放假安
+ 排：2月15日（农历腊月二十八、周日）至23日（农历正月
+ 初七、周一）放假调休，共9天。2月14日（周六）、2月28
+ 日（周六）上班。\n依据：国务院办公厅《关于2026年部
+ 分节假日安排的通知》（国办发明电〔2025〕7号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-5df13c3dfd92ae04@siyancart.github.io
+UID:china-holidays-1a951fd9d413a5d3@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260217
 DTEND;VALUE=DATE:20260218
-SUMMARY:休·春节（初一）
-DESCRIPTION:2026年春节法定放假安排（第3/9天）\n2月15日（农
- 历腊月二十八、周日）至23日（农历正月初七、周一）放
- 假调休，共9天。2月14日（周六）、2月28日（周六）上班
- 。\n依据：国务院办公厅《关于2026年部分节假日安排的
- 通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-95e2b8f1b4ff3985@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260218
-DTEND;VALUE=DATE:20260219
-SUMMARY:休·春节假期
-DESCRIPTION:2026年春节法定放假安排（第4/9天）\n2月15日（农
- 历腊月二十八、周日）至23日（农历正月初七、周一）放
- 假调休，共9天。2月14日（周六）、2月28日（周六）上班
- 。\n依据：国务院办公厅《关于2026年部分节假日安排的
- 通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-80ae9c4e0266a7ee@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260219
-DTEND;VALUE=DATE:20260220
-SUMMARY:休·春节假期
-DESCRIPTION:2026年春节法定放假安排（第5/9天）\n2月15日（农
- 历腊月二十八、周日）至23日（农历正月初七、周一）放
- 假调休，共9天。2月14日（周六）、2月28日（周六）上班
- 。\n依据：国务院办公厅《关于2026年部分节假日安排的
- 通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-f99e74f9bc10e077@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260220
-DTEND;VALUE=DATE:20260221
-SUMMARY:休·春节假期
-DESCRIPTION:2026年春节法定放假安排（第6/9天）\n2月15日（农
- 历腊月二十八、周日）至23日（农历正月初七、周一）放
- 假调休，共9天。2月14日（周六）、2月28日（周六）上班
- 。\n依据：国务院办公厅《关于2026年部分节假日安排的
- 通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-72d395858d0b2f48@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260221
-DTEND;VALUE=DATE:20260222
-SUMMARY:休·春节假期
-DESCRIPTION:2026年春节法定放假安排（第7/9天）\n2月15日（农
- 历腊月二十八、周日）至23日（农历正月初七、周一）放
- 假调休，共9天。2月14日（周六）、2月28日（周六）上班
- 。\n依据：国务院办公厅《关于2026年部分节假日安排的
- 通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-c2a73634d16148a0@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260222
-DTEND;VALUE=DATE:20260223
-SUMMARY:休·春节假期
-DESCRIPTION:2026年春节法定放假安排（第8/9天）\n2月15日（农
- 历腊月二十八、周日）至23日（农历正月初七、周一）放
- 假调休，共9天。2月14日（周六）、2月28日（周六）上班
- 。\n依据：国务院办公厅《关于2026年部分节假日安排的
- 通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-13b3ded2debf9df6@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260223
-DTEND;VALUE=DATE:20260224
-SUMMARY:休·春节假期
-DESCRIPTION:2026年春节法定放假安排（第9/9天）\n2月15日（农
- 历腊月二十八、周日）至23日（农历正月初七、周一）放
- 假调休，共9天。2月14日（周六）、2月28日（周六）上班
- 。\n依据：国务院办公厅《关于2026年部分节假日安排的
- 通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
+SUMMARY:春节
+DESCRIPTION:2026年春节（农历丙午(马)年正月初一）\n放假安
+ 排：2月15日（农历腊月二十八、周日）至23日（农历正月
+ 初七、周一）放假调休，共9天。2月14日（周六）、2月28
+ 日（周六）上班。\n依据：国务院办公厅《关于2026年部
+ 分节假日安排的通知》（国办发明电〔2025〕7号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -221,125 +121,72 @@ UID:china-holidays-1820d224fe00b560@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260228
 DTEND;VALUE=DATE:20260301
-SUMMARY:班·春节补班
+SUMMARY:春节(班)
 DESCRIPTION:2026年春节调休补班（正常上班日）\n2月15日（农
  历腊月二十八、周日）至23日（农历正月初七、周一）放
  假调休，共9天。2月14日（周六）、2月28日（周六）上班
  。\n依据：国务院办公厅《关于2026年部分节假日安排的
  通知》（国办发明电〔2025〕7号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-f4d72084d4e5c66f@siyancart.github.io
+UID:china-holidays-5f6b845d301304b0@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260404
-DTEND;VALUE=DATE:20260405
-SUMMARY:休·清明假期
-DESCRIPTION:2026年清明节法定放假安排（第1/3天）\n4月4日（
- 周六）至6日（周一）放假，共3天。\n依据：国务院办公
- 厅《关于2026年部分节假日安排的通知》（国办发明电〔2
- 025〕7号）
+DTEND;VALUE=DATE:20260407
+SUMMARY:清明节(休)
+DESCRIPTION:2026年清明节法定放假安排（2026-04-04 至 2026-04-06
+ ，共3天）\n4月4日（周六）至6日（周一）放假，共3天。\
+ n依据：国务院办公厅《关于2026年部分节假日安排的通知
+ 》（国办发明电〔2025〕7号）
 CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-a0a97140d4b0673e@siyancart.github.io
+UID:china-holidays-8db788d5313da7dc@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
-SUMMARY:休·清明节
-DESCRIPTION:2026年清明节法定放假安排（第2/3天）\n4月4日（
- 周六）至6日（周一）放假，共3天。\n依据：国务院办公
- 厅《关于2026年部分节假日安排的通知》（国办发明电〔2
- 025〕7号）
-CATEGORIES:法定节假日,休
+SUMMARY:清明节
+DESCRIPTION:2026年清明节（农历丙午(马)年二月十八）\n放假
+ 安排：4月4日（周六）至6日（周一）放假，共3天。\n依
+ 据：国务院办公厅《关于2026年部分节假日安排的通知》
+ （国办发明电〔2025〕7号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-8bee4a860370be0e@siyancart.github.io
+UID:china-holidays-935083c687e4a762@siyancart.github.io
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260406
-DTEND;VALUE=DATE:20260407
-SUMMARY:休·清明假期
-DESCRIPTION:2026年清明节法定放假安排（第3/3天）\n4月4日（
- 周六）至6日（周一）放假，共3天。\n依据：国务院办公
- 厅《关于2026年部分节假日安排的通知》（国办发明电〔2
- 025〕7号）
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260506
+SUMMARY:劳动节(休)
+DESCRIPTION:2026年劳动节法定放假安排（2026-05-01 至 2026-05-05
+ ，共5天）\n5月1日（周五）至5日（周二）放假调休，共5
+ 天。5月9日（周六）上班。\n依据：国务院办公厅《关于2
+ 026年部分节假日安排的通知》（国办发明电〔2025〕7号）
 CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-c060b0851f19baa2@siyancart.github.io
+UID:china-holidays-b2ae8f678c6a0500@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
-SUMMARY:休·劳动节
-DESCRIPTION:2026年劳动节法定放假安排（第1/5天）\n5月1日（
- 周五）至5日（周二）放假调休，共5天。5月9日（周六）
- 上班。\n依据：国务院办公厅《关于2026年部分节假日安
- 排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-b637101f44df4419@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260502
-DTEND;VALUE=DATE:20260503
-SUMMARY:休·劳动节假期
-DESCRIPTION:2026年劳动节法定放假安排（第2/5天）\n5月1日（
- 周五）至5日（周二）放假调休，共5天。5月9日（周六）
- 上班。\n依据：国务院办公厅《关于2026年部分节假日安
- 排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-71d1ebf099f26e41@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260503
-DTEND;VALUE=DATE:20260504
-SUMMARY:休·劳动节假期
-DESCRIPTION:2026年劳动节法定放假安排（第3/5天）\n5月1日（
- 周五）至5日（周二）放假调休，共5天。5月9日（周六）
- 上班。\n依据：国务院办公厅《关于2026年部分节假日安
- 排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-5a8f5d4a3da29214@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260504
-DTEND;VALUE=DATE:20260505
-SUMMARY:休·劳动节假期
-DESCRIPTION:2026年劳动节法定放假安排（第4/5天）\n5月1日（
- 周五）至5日（周二）放假调休，共5天。5月9日（周六）
- 上班。\n依据：国务院办公厅《关于2026年部分节假日安
- 排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-437225d3bd677adf@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260505
-DTEND;VALUE=DATE:20260506
-SUMMARY:休·劳动节假期
-DESCRIPTION:2026年劳动节法定放假安排（第5/5天）\n5月1日（
- 周五）至5日（周二）放假调休，共5天。5月9日（周六）
- 上班。\n依据：国务院办公厅《关于2026年部分节假日安
- 排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
+SUMMARY:劳动节
+DESCRIPTION:2026年劳动节（农历丙午(马)年三月十五）\n放假
+ 安排：5月1日（周五）至5日（周二）放假调休，共5天。5
+ 月9日（周六）上班。\n依据：国务院办公厅《关于2026年
+ 部分节假日安排的通知》（国办发明电〔2025〕7号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -348,54 +195,42 @@ UID:china-holidays-81754eca8490ae31@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
-SUMMARY:班·劳动节补班
+SUMMARY:劳动节(班)
 DESCRIPTION:2026年劳动节调休补班（正常上班日）\n5月1日（
  周五）至5日（周二）放假调休，共5天。5月9日（周六）
  上班。\n依据：国务院办公厅《关于2026年部分节假日安
  排的通知》（国办发明电〔2025〕7号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-17f0a83abf5407b2@siyancart.github.io
+UID:china-holidays-2aefb9f39e3951e4@siyancart.github.io
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260622
+SUMMARY:端午节(休)
+DESCRIPTION:2026年端午节法定放假安排（2026-06-19 至 2026-06-21
+ ，共3天）\n6月19日（周五）至21日（周日）放假，共3天
+ 。\n依据：国务院办公厅《关于2026年部分节假日安排的
+ 通知》（国办发明电〔2025〕7号）
+CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:china-holidays-b7d7c9b28e68f960@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
-SUMMARY:休·端午节
-DESCRIPTION:2026年端午节法定放假安排（第1/3天）\n6月19日（
- 周五）至21日（周日）放假，共3天。\n依据：国务院办公
- 厅《关于2026年部分节假日安排的通知》（国办发明电〔2
- 025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-30a3859ef18cefbf@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260620
-DTEND;VALUE=DATE:20260621
-SUMMARY:休·端午假期
-DESCRIPTION:2026年端午节法定放假安排（第2/3天）\n6月19日（
- 周五）至21日（周日）放假，共3天。\n依据：国务院办公
- 厅《关于2026年部分节假日安排的通知》（国办发明电〔2
- 025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-5438fe20f10bca1d@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260621
-DTEND;VALUE=DATE:20260622
-SUMMARY:休·端午假期
-DESCRIPTION:2026年端午节法定放假安排（第3/3天）\n6月19日（
- 周五）至21日（周日）放假，共3天。\n依据：国务院办公
- 厅《关于2026年部分节假日安排的通知》（国办发明电〔2
- 025〕7号）
-CATEGORIES:法定节假日,休
+SUMMARY:端午节
+DESCRIPTION:2026年端午节（农历丙午(马)年五月初五）\n放假
+ 安排：6月19日（周五）至21日（周日）放假，共3天。\n依
+ 据：国务院办公厅《关于2026年部分节假日安排的通知》
+ （国办发明电〔2025〕7号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -404,152 +239,73 @@ UID:china-holidays-7d738e7836c9c825@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:班·国庆补班
+SUMMARY:国庆节(班)
 DESCRIPTION:2026年国庆节调休补班（正常上班日）\n10月1日（
  周四）至7日（周三）放假调休，共7天。9月20日（周日）
  、10月10日（周六）上班。\n依据：国务院办公厅《关于20
  26年部分节假日安排的通知》（国办发明电〔2025〕7号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-73a25e438ef9fbf7@siyancart.github.io
+UID:china-holidays-af6d6d62aefedd88@siyancart.github.io
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260928
+SUMMARY:中秋节(休)
+DESCRIPTION:2026年中秋节法定放假安排（2026-09-25 至 2026-09-27
+ ，共3天）\n9月25日（周五）至27日（周日）放假，共3天
+ 。\n依据：国务院办公厅《关于2026年部分节假日安排的
+ 通知》（国办发明电〔2025〕7号）
+CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:china-holidays-2f8a11a0546cf2dd@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
-SUMMARY:休·中秋节
-DESCRIPTION:2026年中秋节法定放假安排（第1/3天）\n9月25日（
- 周五）至27日（周日）放假，共3天。\n依据：国务院办公
- 厅《关于2026年部分节假日安排的通知》（国办发明电〔2
- 025〕7号）
-CATEGORIES:法定节假日,休
+SUMMARY:中秋节
+DESCRIPTION:2026年中秋节（农历丙午(马)年八月十五）\n放假
+ 安排：9月25日（周五）至27日（周日）放假，共3天。\n依
+ 据：国务院办公厅《关于2026年部分节假日安排的通知》
+ （国办发明电〔2025〕7号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-57949a1ff8bc6b33@siyancart.github.io
+UID:china-holidays-8afa0eeb0e6b9bd9@siyancart.github.io
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260926
-DTEND;VALUE=DATE:20260927
-SUMMARY:休·中秋假期
-DESCRIPTION:2026年中秋节法定放假安排（第2/3天）\n9月25日（
- 周五）至27日（周日）放假，共3天。\n依据：国务院办公
- 厅《关于2026年部分节假日安排的通知》（国办发明电〔2
- 025〕7号）
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261008
+SUMMARY:国庆节(休)
+DESCRIPTION:2026年国庆节法定放假安排（2026-10-01 至 2026-10-07
+ ，共7天）\n10月1日（周四）至7日（周三）放假调休，共7
+ 天。9月20日（周日）、10月10日（周六）上班。\n依据：
+ 国务院办公厅《关于2026年部分节假日安排的通知》（国
+ 办发明电〔2025〕7号）
 CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-7218a72d362f546b@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260927
-DTEND;VALUE=DATE:20260928
-SUMMARY:休·中秋假期
-DESCRIPTION:2026年中秋节法定放假安排（第3/3天）\n9月25日（
- 周五）至27日（周日）放假，共3天。\n依据：国务院办公
- 厅《关于2026年部分节假日安排的通知》（国办发明电〔2
- 025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-ca57c20617798b67@siyancart.github.io
+UID:china-holidays-3e76e1b38798059f@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
-SUMMARY:休·国庆节
-DESCRIPTION:2026年国庆节法定放假安排（第1/7天）\n10月1日（
- 周四）至7日（周三）放假调休，共7天。9月20日（周日）
- 、10月10日（周六）上班。\n依据：国务院办公厅《关于20
- 26年部分节假日安排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-09b766f2c21bd1c6@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261003
-SUMMARY:休·国庆假期
-DESCRIPTION:2026年国庆节法定放假安排（第2/7天）\n10月1日（
- 周四）至7日（周三）放假调休，共7天。9月20日（周日）
- 、10月10日（周六）上班。\n依据：国务院办公厅《关于20
- 26年部分节假日安排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-9069b3a7189d1400@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261003
-DTEND;VALUE=DATE:20261004
-SUMMARY:休·国庆假期
-DESCRIPTION:2026年国庆节法定放假安排（第3/7天）\n10月1日（
- 周四）至7日（周三）放假调休，共7天。9月20日（周日）
- 、10月10日（周六）上班。\n依据：国务院办公厅《关于20
- 26年部分节假日安排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-a80658914b2b17e2@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261004
-DTEND;VALUE=DATE:20261005
-SUMMARY:休·国庆假期
-DESCRIPTION:2026年国庆节法定放假安排（第4/7天）\n10月1日（
- 周四）至7日（周三）放假调休，共7天。9月20日（周日）
- 、10月10日（周六）上班。\n依据：国务院办公厅《关于20
- 26年部分节假日安排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-259f40c809dc1fdb@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-SUMMARY:休·国庆假期
-DESCRIPTION:2026年国庆节法定放假安排（第5/7天）\n10月1日（
- 周四）至7日（周三）放假调休，共7天。9月20日（周日）
- 、10月10日（周六）上班。\n依据：国务院办公厅《关于20
- 26年部分节假日安排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-76c5e1b0099dff2c@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-SUMMARY:休·国庆假期
-DESCRIPTION:2026年国庆节法定放假安排（第6/7天）\n10月1日（
- 周四）至7日（周三）放假调休，共7天。9月20日（周日）
- 、10月10日（周六）上班。\n依据：国务院办公厅《关于20
- 26年部分节假日安排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-83ae087572a36c2e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-SUMMARY:休·国庆假期
-DESCRIPTION:2026年国庆节法定放假安排（第7/7天）\n10月1日（
- 周四）至7日（周三）放假调休，共7天。9月20日（周日）
- 、10月10日（周六）上班。\n依据：国务院办公厅《关于20
- 26年部分节假日安排的通知》（国办发明电〔2025〕7号）
-CATEGORIES:法定节假日,休
+SUMMARY:国庆节
+DESCRIPTION:2026年国庆节（农历丙午(马)年八月廿一）\n放假
+ 安排：10月1日（周四）至7日（周三）放假调休，共7天。
+ 9月20日（周日）、10月10日（周六）上班。\n依据：国务
+ 院办公厅《关于2026年部分节假日安排的通知》（国办发
+ 明电〔2025〕7号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -558,54 +314,42 @@ UID:china-holidays-4334e5b34bd8a2be@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:班·国庆补班
+SUMMARY:国庆节(班)
 DESCRIPTION:2026年国庆节调休补班（正常上班日）\n10月1日（
  周四）至7日（周三）放假调休，共7天。9月20日（周日）
  、10月10日（周六）上班。\n依据：国务院办公厅《关于20
  26年部分节假日安排的通知》（国办发明电〔2025〕7号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-faa7c2666a9e66db@siyancart.github.io
+UID:china-holidays-3f02e1a8271aa4cb@siyancart.github.io
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:元旦(休)
+DESCRIPTION:2027年元旦法定放假安排（2027-01-01 至 2027-01-03，
+ 共3天）\n1月1日（周五）至3日（周日）放假，共3天。\n
+ 依据：国务院办公厅《关于2027年部分节假日安排的通知
+ 》（国办发明电〔2026〕10号）
+CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:china-holidays-b6124caa68235078@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:休·元旦
-DESCRIPTION:2027年元旦法定放假安排（第1/3天）\n1月1日（周
- 五）至3日（周日）放假，共3天。\n依据：国务院办公厅
- 《关于2027年部分节假日安排的通知》（国办发明电〔2026
- 〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-ebc487c79d4816d5@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:休·元旦假期
-DESCRIPTION:2027年元旦法定放假安排（第2/3天）\n1月1日（周
- 五）至3日（周日）放假，共3天。\n依据：国务院办公厅
- 《关于2027年部分节假日安排的通知》（国办发明电〔2026
- 〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-e6e7a691590b96e6@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:休·元旦假期
-DESCRIPTION:2027年元旦法定放假安排（第3/3天）\n1月1日（周
- 五）至3日（周日）放假，共3天。\n依据：国务院办公厅
- 《关于2027年部分节假日安排的通知》（国办发明电〔2026
- 〕10号）
-CATEGORIES:法定节假日,休
+SUMMARY:元旦
+DESCRIPTION:2027年元旦（农历丙午(马)年冬月廿四）\n放假安
+ 排：1月1日（周五）至3日（周日）放假，共3天。\n依据
+ ：国务院办公厅《关于2027年部分节假日安排的通知》（
+ 国办发明电〔2026〕10号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -614,148 +358,60 @@ UID:china-holidays-d9a7aba0de137e8c@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:班·春节补班
+SUMMARY:春节(班)
 DESCRIPTION:2027年春节调休补班（正常上班日）\n2月5日（农
  历除夕、周五）至13日（农历正月初八、周六）放假调休
  ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
  据：国务院办公厅《关于2027年部分节假日安排的通知》
  （国办发明电〔2026〕10号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-83dbbef3af8e457a@siyancart.github.io
+UID:china-holidays-b6b0608601b2114d@siyancart.github.io
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270214
+SUMMARY:春节(休)
+DESCRIPTION:2027年春节法定放假安排（2027-02-05 至 2027-02-13，
+ 共9天）\n2月5日（农历除夕、周五）至13日（农历正月初
+ 八、周六）放假调休，共9天。1月31日（周日）、2月14日
+ （周日）上班。\n依据：国务院办公厅《关于2027年部分
+ 节假日安排的通知》（国办发明电〔2026〕10号）
+CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:china-holidays-14ff9490f2b0d839@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:休·除夕
-DESCRIPTION:2027年春节法定放假安排（第1/9天）\n2月5日（农
- 历除夕、周五）至13日（农历正月初八、周六）放假调休
- ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
- 据：国务院办公厅《关于2027年部分节假日安排的通知》
- （国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
+SUMMARY:除夕
+DESCRIPTION:2027年除夕（农历丙午(马)年腊月廿九）\n放假安
+ 排：2月5日（农历除夕、周五）至13日（农历正月初八、
+ 周六）放假调休，共9天。1月31日（周日）、2月14日（周
+ 日）上班。\n依据：国务院办公厅《关于2027年部分节假
+ 日安排的通知》（国办发明电〔2026〕10号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-de073b48cc98822d@siyancart.github.io
+UID:china-holidays-987d207f0f2723de@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:休·春节（初一）
-DESCRIPTION:2027年春节法定放假安排（第2/9天）\n2月5日（农
- 历除夕、周五）至13日（农历正月初八、周六）放假调休
- ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
- 据：国务院办公厅《关于2027年部分节假日安排的通知》
- （国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-f6f0a448f7477945@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
-SUMMARY:休·春节假期
-DESCRIPTION:2027年春节法定放假安排（第3/9天）\n2月5日（农
- 历除夕、周五）至13日（农历正月初八、周六）放假调休
- ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
- 据：国务院办公厅《关于2027年部分节假日安排的通知》
- （国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-0509d42bb2e76d4e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:休·春节假期
-DESCRIPTION:2027年春节法定放假安排（第4/9天）\n2月5日（农
- 历除夕、周五）至13日（农历正月初八、周六）放假调休
- ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
- 据：国务院办公厅《关于2027年部分节假日安排的通知》
- （国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-3bd2d34d231cade9@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-SUMMARY:休·春节假期
-DESCRIPTION:2027年春节法定放假安排（第5/9天）\n2月5日（农
- 历除夕、周五）至13日（农历正月初八、周六）放假调休
- ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
- 据：国务院办公厅《关于2027年部分节假日安排的通知》
- （国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-61467f962c905d6b@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:休·春节假期
-DESCRIPTION:2027年春节法定放假安排（第6/9天）\n2月5日（农
- 历除夕、周五）至13日（农历正月初八、周六）放假调休
- ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
- 据：国务院办公厅《关于2027年部分节假日安排的通知》
- （国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-d6b7f28b1c8a0f7e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:休·春节假期
-DESCRIPTION:2027年春节法定放假安排（第7/9天）\n2月5日（农
- 历除夕、周五）至13日（农历正月初八、周六）放假调休
- ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
- 据：国务院办公厅《关于2027年部分节假日安排的通知》
- （国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-ddd49f37814a778d@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:休·春节假期
-DESCRIPTION:2027年春节法定放假安排（第8/9天）\n2月5日（农
- 历除夕、周五）至13日（农历正月初八、周六）放假调休
- ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
- 据：国务院办公厅《关于2027年部分节假日安排的通知》
- （国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-6f8989d51b18d128@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:休·春节假期
-DESCRIPTION:2027年春节法定放假安排（第9/9天）\n2月5日（农
- 历除夕、周五）至13日（农历正月初八、周六）放假调休
- ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
- 据：国务院办公厅《关于2027年部分节假日安排的通知》
- （国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
+SUMMARY:春节
+DESCRIPTION:2027年春节（农历丁未(羊)年正月初一）\n放假安
+ 排：2月5日（农历除夕、周五）至13日（农历正月初八、
+ 周六）放假调休，共9天。1月31日（周日）、2月14日（周
+ 日）上班。\n依据：国务院办公厅《关于2027年部分节假
+ 日安排的通知》（国办发明电〔2026〕10号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -764,125 +420,73 @@ UID:china-holidays-5a2ec784dda5bdb0@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:班·春节补班
+SUMMARY:春节(班)
 DESCRIPTION:2027年春节调休补班（正常上班日）\n2月5日（农
  历除夕、周五）至13日（农历正月初八、周六）放假调休
  ，共9天。1月31日（周日）、2月14日（周日）上班。\n依
  据：国务院办公厅《关于2027年部分节假日安排的通知》
  （国办发明电〔2026〕10号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-0dcd9cb772c4526c@siyancart.github.io
+UID:china-holidays-a3cd4858fe368cfd@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
-SUMMARY:休·清明假期
-DESCRIPTION:2027年清明节法定放假安排（第1/3天）\n4月3日（
- 周六）至5日（周一）放假，共3天。\n依据：国务院办公
- 厅《关于2027年部分节假日安排的通知》（国办发明电〔2
- 026〕10号）
+DTEND;VALUE=DATE:20270406
+SUMMARY:清明节(休)
+DESCRIPTION:2027年清明节法定放假安排（2027-04-03 至 2027-04-05
+ ，共3天）\n4月3日（周六）至5日（周一）放假，共3天。\
+ n依据：国务院办公厅《关于2027年部分节假日安排的通知
+ 》（国办发明电〔2026〕10号）
 CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-e9672ee147bc867d@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
-SUMMARY:休·清明假期
-DESCRIPTION:2027年清明节法定放假安排（第2/3天）\n4月3日（
- 周六）至5日（周一）放假，共3天。\n依据：国务院办公
- 厅《关于2027年部分节假日安排的通知》（国办发明电〔2
- 026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-361dba3226f7c1d3@siyancart.github.io
+UID:china-holidays-d91d75c0fb95b9ea@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
-SUMMARY:休·清明节
-DESCRIPTION:2027年清明节法定放假安排（第3/3天）\n4月3日（
- 周六）至5日（周一）放假，共3天。\n依据：国务院办公
- 厅《关于2027年部分节假日安排的通知》（国办发明电〔2
- 026〕10号）
-CATEGORIES:法定节假日,休
+SUMMARY:清明节
+DESCRIPTION:2027年清明节（农历丁未(羊)年二月廿九）\n放假
+ 安排：4月3日（周六）至5日（周一）放假，共3天。\n依
+ 据：国务院办公厅《关于2027年部分节假日安排的通知》
+ （国办发明电〔2026〕10号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-109fbca1c8461b05@siyancart.github.io
+UID:china-holidays-d936704113a5d372@siyancart.github.io
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:劳动节(休)
+DESCRIPTION:2027年劳动节法定放假安排（2027-05-01 至 2027-05-05
+ ，共5天）\n5月1日（周六）至5日（周三）放假调休，共5
+ 天。5月8日（周六）上班。\n依据：国务院办公厅《关于2
+ 027年部分节假日安排的通知》（国办发明电〔2026〕10号
+ ）
+CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:china-holidays-fcf3502a44868760@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:休·劳动节
-DESCRIPTION:2027年劳动节法定放假安排（第1/5天）\n5月1日（
- 周六）至5日（周三）放假调休，共5天。5月8日（周六）
- 上班。\n依据：国务院办公厅《关于2027年部分节假日安
- 排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-cafb10dad9f4a6ed@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
-SUMMARY:休·劳动节假期
-DESCRIPTION:2027年劳动节法定放假安排（第2/5天）\n5月1日（
- 周六）至5日（周三）放假调休，共5天。5月8日（周六）
- 上班。\n依据：国务院办公厅《关于2027年部分节假日安
- 排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-f38fbd930344277e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
-SUMMARY:休·劳动节假期
-DESCRIPTION:2027年劳动节法定放假安排（第3/5天）\n5月1日（
- 周六）至5日（周三）放假调休，共5天。5月8日（周六）
- 上班。\n依据：国务院办公厅《关于2027年部分节假日安
- 排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-99e203c107a8261b@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270504
-DTEND;VALUE=DATE:20270505
-SUMMARY:休·劳动节假期
-DESCRIPTION:2027年劳动节法定放假安排（第4/5天）\n5月1日（
- 周六）至5日（周三）放假调休，共5天。5月8日（周六）
- 上班。\n依据：国务院办公厅《关于2027年部分节假日安
- 排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-f13fb856206ff563@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270505
-DTEND;VALUE=DATE:20270506
-SUMMARY:休·劳动节假期
-DESCRIPTION:2027年劳动节法定放假安排（第5/5天）\n5月1日（
- 周六）至5日（周三）放假调休，共5天。5月8日（周六）
- 上班。\n依据：国务院办公厅《关于2027年部分节假日安
- 排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
+SUMMARY:劳动节
+DESCRIPTION:2027年劳动节（农历丁未(羊)年三月廿五）\n放假
+ 安排：5月1日（周六）至5日（周三）放假调休，共5天。5
+ 月8日（周六）上班。\n依据：国务院办公厅《关于2027年
+ 部分节假日安排的通知》（国办发明电〔2026〕10号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -891,38 +495,43 @@ UID:china-holidays-2bc30e61c922445b@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:班·劳动节补班
+SUMMARY:劳动节(班)
 DESCRIPTION:2027年劳动节调休补班（正常上班日）\n5月1日（
  周六）至5日（周三）放假调休，共5天。5月8日（周六）
  上班。\n依据：国务院办公厅《关于2027年部分节假日安
  排的通知》（国办发明电〔2026〕10号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-5f951d73314ad59b@siyancart.github.io
+UID:china-holidays-0a9e35c80b884253@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
-SUMMARY:休·端午节
-DESCRIPTION:2027年端午节法定放假安排（第1/1天）\n6月9日（
- 周三）放假，共1天。\n依据：国务院办公厅《关于2027年
- 部分节假日安排的通知》（国办发明电〔2026〕10号）
+SUMMARY:端午节(休)
+DESCRIPTION:2027年端午节法定放假安排（2027-06-09 至 2027-06-09
+ ，共1天）\n6月9日（周三）放假，共1天。\n依据：国务院
+ 办公厅《关于2027年部分节假日安排的通知》（国办发明
+ 电〔2026〕10号）
 CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-bce2d9ce792895b2@siyancart.github.io
+UID:china-holidays-115522e52bf19352@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
-SUMMARY:休·中秋节
-DESCRIPTION:2027年中秋节法定放假安排（第1/1天）\n9月15日（
- 周三）放假，共1天。\n依据：国务院办公厅《关于2027年
- 部分节假日安排的通知》（国办发明电〔2026〕10号）
+SUMMARY:中秋节(休)
+DESCRIPTION:2027年中秋节法定放假安排（2027-09-15 至 2027-09-15
+ ，共1天）\n9月15日（周三）放假，共1天。\n依据：国务
+ 院办公厅《关于2027年部分节假日安排的通知》（国办发
+ 明电〔2026〕10号）
 CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -931,110 +540,44 @@ UID:china-holidays-1331de40bf8f299a@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
-SUMMARY:班·国庆补班
+SUMMARY:国庆节(班)
 DESCRIPTION:2027年国庆节调休补班（正常上班日）\n10月1日（
  周五）至7日（周四）放假调休，共7天。9月26日（周日）
  、10月9日（周六）上班。\n依据：国务院办公厅《关于202
  7年部分节假日安排的通知》（国办发明电〔2026〕10号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:china-holidays-7967bed579324fb5@siyancart.github.io
+UID:china-holidays-0709e26bb2ce064f@siyancart.github.io
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271008
+SUMMARY:国庆节(休)
+DESCRIPTION:2027年国庆节法定放假安排（2027-10-01 至 2027-10-07
+ ，共7天）\n10月1日（周五）至7日（周四）放假调休，共7
+ 天。9月26日（周日）、10月9日（周六）上班。\n依据：国
+ 务院办公厅《关于2027年部分节假日安排的通知》（国办
+ 发明电〔2026〕10号）
+CATEGORIES:法定节假日,休
+X-APPLE-SPECIAL-DAY:WORK-HOLIDAY
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:china-holidays-abd13e7f44cea05c@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
-SUMMARY:休·国庆节
-DESCRIPTION:2027年国庆节法定放假安排（第1/7天）\n10月1日（
- 周五）至7日（周四）放假调休，共7天。9月26日（周日）
- 、10月9日（周六）上班。\n依据：国务院办公厅《关于202
- 7年部分节假日安排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-01070dd18e5de7de@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271002
-DTEND;VALUE=DATE:20271003
-SUMMARY:休·国庆假期
-DESCRIPTION:2027年国庆节法定放假安排（第2/7天）\n10月1日（
- 周五）至7日（周四）放假调休，共7天。9月26日（周日）
- 、10月9日（周六）上班。\n依据：国务院办公厅《关于202
- 7年部分节假日安排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-978487361d88d260@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271003
-DTEND;VALUE=DATE:20271004
-SUMMARY:休·国庆假期
-DESCRIPTION:2027年国庆节法定放假安排（第3/7天）\n10月1日（
- 周五）至7日（周四）放假调休，共7天。9月26日（周日）
- 、10月9日（周六）上班。\n依据：国务院办公厅《关于202
- 7年部分节假日安排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-d059ee7b529c511c@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271004
-DTEND;VALUE=DATE:20271005
-SUMMARY:休·国庆假期
-DESCRIPTION:2027年国庆节法定放假安排（第4/7天）\n10月1日（
- 周五）至7日（周四）放假调休，共7天。9月26日（周日）
- 、10月9日（周六）上班。\n依据：国务院办公厅《关于202
- 7年部分节假日安排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-938883f79274fc40@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271005
-DTEND;VALUE=DATE:20271006
-SUMMARY:休·国庆假期
-DESCRIPTION:2027年国庆节法定放假安排（第5/7天）\n10月1日（
- 周五）至7日（周四）放假调休，共7天。9月26日（周日）
- 、10月9日（周六）上班。\n依据：国务院办公厅《关于202
- 7年部分节假日安排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-279ea94274d7d8d9@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271006
-DTEND;VALUE=DATE:20271007
-SUMMARY:休·国庆假期
-DESCRIPTION:2027年国庆节法定放假安排（第6/7天）\n10月1日（
- 周五）至7日（周四）放假调休，共7天。9月26日（周日）
- 、10月9日（周六）上班。\n依据：国务院办公厅《关于202
- 7年部分节假日安排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:china-holidays-ebff3d88446831b5@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271007
-DTEND;VALUE=DATE:20271008
-SUMMARY:休·国庆假期
-DESCRIPTION:2027年国庆节法定放假安排（第7/7天）\n10月1日（
- 周五）至7日（周四）放假调休，共7天。9月26日（周日）
- 、10月9日（周六）上班。\n依据：国务院办公厅《关于202
- 7年部分节假日安排的通知》（国办发明电〔2026〕10号）
-CATEGORIES:法定节假日,休
+SUMMARY:国庆节
+DESCRIPTION:2027年国庆节（农历丁未(羊)年九月初二）\n放假
+ 安排：10月1日（周五）至7日（周四）放假调休，共7天。
+ 9月26日（周日）、10月9日（周六）上班。\n依据：国务院
+ 办公厅《关于2027年部分节假日安排的通知》（国办发明
+ 电〔2026〕10号）
+CATEGORIES:法定节假日,节日
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1043,12 +586,13 @@ UID:china-holidays-8459821c91a7c19a@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
-SUMMARY:班·国庆补班
+SUMMARY:国庆节(班)
 DESCRIPTION:2027年国庆节调休补班（正常上班日）\n10月1日（
  周五）至7日（周四）放假调休，共7天。9月26日（周日）
  、10月9日（周六）上班。\n依据：国务院办公厅《关于202
  7年部分节假日安排的通知》（国办发明电〔2026〕10号）
 CATEGORIES:调休补班,班
+X-APPLE-SPECIAL-DAY:ALTERNATE-WORKDAY
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

@@ -26,6 +26,7 @@ class CalendarEvent:
     description: str = ""
     categories: Tuple[str, ...] = ()
     location: str = ""
+    extra_props: Tuple[Tuple[str, str], ...] = ()
 
     def __post_init__(self) -> None:
         if self.end_date_inclusive < self.start_date:
@@ -108,7 +109,7 @@ def render_ics(meta: CalendarMetadata, events: Iterable[CalendarEvent]) -> str:
 
     sorted_events = sorted(
         events,
-        key=lambda e: (e.start_date, e.end_date_inclusive, e.summary, e.uid_key),
+        key=lambda e: (e.start_date, -((e.end_date_inclusive - e.start_date).days), e.summary, e.uid_key),
     )
 
     seen_uids = set()
@@ -134,6 +135,8 @@ def render_ics(meta: CalendarMetadata, events: Iterable[CalendarEvent]) -> str:
         if ev.categories:
             escaped_cats = ",".join(escape_ics_text(c) for c in ev.categories)
             lines.append(f"CATEGORIES:{escaped_cats}")
+        for prop_name, prop_val in ev.extra_props:
+            lines.append(f"{prop_name}:{prop_val}")
         lines.append("TRANSP:TRANSPARENT")
         lines.append("STATUS:CONFIRMED")
         lines.append("END:VEVENT")

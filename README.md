@@ -10,9 +10,9 @@
 
 | 日历名称 | 默认配色 | 覆盖内容 | 日程数 | iPhone 订阅链接（Raw HTTPS） |
 | --- | --- | --- | ---: | --- |
-| **中国法定节假日（含调休）** | `#E53935` 红 | 国务院办公厅 2026–2027 官方放假（`休·`）与调休补班（`班·`） | 73 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/china-holidays.ics` |
-| **国内非放假日期** | `#2E7D32` 绿 | 二十四节气（含精确北京时间交节时刻）、传统民俗节、农历初一/十五、数九与三伏、国内重要纪念日 | 188 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/china-observances.ics` |
-| **国际节假日** | `#1E88E5` 蓝 | 美、英、日、韩、新加坡、中国香港、中国台湾、德、法、加、澳及欧美/国际通用节日（同日多国自动合并） | 215 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/international-holidays.ics` |
+| **中国法定节假日（含调休）** | `#E53935` 红 | 国务院办公厅 2026–2027 官方连续假期横条（如 `春节(休)`）、节日正日单独标出（如 `除夕`、`春节`）与调休补班（如 `春节(班)`），内置 `X-APPLE-SPECIAL-DAY` 标记 | 39 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/china-holidays.ics` |
+| **国内非放假日期** | `#2E7D32` 绿 | 二十四节气（精确交节时刻）、传统民俗节、农历初一/十五、数九与三伏、国内重要纪念日（无多余前缀，直接显示 `立春`、`元宵节`、`七九`、`初伏` 等） | 188 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/china-observances.ics` |
+| **国际节假日** | `#1E88E5` 蓝 | 美、英、日、韩、新加坡、中国香港、中国台湾、德、法、加、澳及国际通用节日（节日名称优先显示、地区后缀紧凑标注，同日多国自动合并） | 215 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/international-holidays.ics` |
 | **云南大学校历** | `#8E24AA` 紫 | 2025–2026 春季 & 2026–2027 秋/春学期教学周次、注册/开学、军训/研学、缓考、运动会、期末考与寒暑假 | 89 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/ynu-calendar.ics` |
 
 > **Safari 一键唤起订阅（`webcal://`）**：将上方任意链接开头的 `https://` 替换为 `webcal://`，在 iPhone Safari 中打开即可直接弹出系统日历订阅窗口：

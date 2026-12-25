@@ -51,12 +51,6 @@ def _dtstamp_from_last_updated(last_updated: str) -> str:
     return d.strftime("%Y%m%dT000000Z")
 
 
-def _short_holiday_name(name: str) -> str:
-    if name.endswith("节") and len(name) >= 3 and name != "劳动节":
-        return name[:-1]
-    return name
-
-
 def _nth_weekday_of_month(year: int, month: int, weekday: int, nth: int) -> dt.date:
     """Return the n-th occurrence of `weekday` (Mon=0..Sun=6) in (year, month)."""
     first = dt.date(year, month, 1)
@@ -77,50 +71,73 @@ def build_china_holidays() -> Tuple[CalendarMetadata, List[CalendarEvent], Dict[
 
     events: List[CalendarEvent] = []
     years_sorted = sorted(data["years"].keys())
+    total_rest_days = 0
+    rest_blocks = 0
+    festival_days = 0
+    work_days_count = 0
 
     for year_str in years_sorted:
         year_cfg = data["years"][year_str]
         source = year_cfg.get("source", "国务院办公厅节假日安排通知")
         for item in year_cfg["holidays"]:
             name = item["name"]
-            short_name = _short_holiday_name(name)
             start = _parse_date(item["rest_start"])
             end = _parse_date(item["rest_end"])
             total_days = (end - start).days + 1
+            total_rest_days += total_days
             main_days: Dict[str, str] = item.get("main_days", {})
             note = item.get("note", "")
 
-            cur = start
-            day_idx = 1
-            while cur <= end:
-                iso = cur.isoformat()
-                if iso in main_days:
-                    summary = f"休·{main_days[iso]}"
-                else:
-                    summary = f"休·{short_name}假期"
-                desc_lines = [
-                    f"{year_str}年{name}法定放假安排（第{day_idx}/{total_days}天）",
+            # 1. Continuous holiday span bar: e.g. "春节(休)" spanning Feb 15–23
+            rest_desc_lines = [
+                f"{year_str}年{name}法定放假安排（{start.isoformat()} 至 {end.isoformat()}，共{total_days}天）",
+            ]
+            if note:
+                rest_desc_lines.append(note)
+            rest_desc_lines.append(f"依据：{source}")
+
+            events.append(
+                CalendarEvent(
+                    uid_key=f"rest-span-{year_str}-{start.isoformat()}-{name}",
+                    summary=f"{name}(休)",
+                    start_date=start,
+                    end_date_inclusive=end,
+                    description="\n".join(rest_desc_lines),
+                    categories=("法定节假日", "休"),
+                    extra_props=(("X-APPLE-SPECIAL-DAY", "WORK-HOLIDAY"),),
+                )
+            )
+            rest_blocks += 1
+
+            # 2. Individual single-day festival markers on the actual festival date(s)
+            # For 1-day holidays where the single rest day IS the sole main day, skip duplicating the same title.
+            for main_iso, main_name in sorted(main_days.items()):
+                mdate = _parse_date(main_iso)
+                if total_days == 1 and mdate == start and main_name == name:
+                    continue
+                m_lunar = solar_to_lunar(mdate)
+                f_desc_lines = [
+                    f"{year_str}年{main_name}（农历{m_lunar.full_name}）",
                 ]
                 if note:
-                    desc_lines.append(note)
-                desc_lines.append(f"依据：{source}")
+                    f_desc_lines.append(f"放假安排：{note}")
+                f_desc_lines.append(f"依据：{source}")
 
                 events.append(
                     CalendarEvent(
-                        uid_key=f"rest-{iso}-{name}",
-                        summary=summary,
-                        start_date=cur,
-                        end_date_inclusive=cur,
-                        description="\n".join(desc_lines),
-                        categories=("法定节假日", "休"),
+                        uid_key=f"festival-{main_iso}-{main_name}",
+                        summary=main_name,
+                        start_date=mdate,
+                        end_date_inclusive=mdate,
+                        description="\n".join(f_desc_lines),
+                        categories=("法定节假日", "节日"),
                     )
                 )
-                cur += dt.timedelta(days=1)
-                day_idx += 1
+                festival_days += 1
 
+            # 3. Swapped workdays: e.g. "春节(班)"
             for work_iso in item.get("work_days", []):
                 wdate = _parse_date(work_iso)
-                summary = f"班·{short_name}补班"
                 desc_lines = [
                     f"{year_str}年{name}调休补班（正常上班日）",
                 ]
@@ -131,18 +148,22 @@ def build_china_holidays() -> Tuple[CalendarMetadata, List[CalendarEvent], Dict[
                 events.append(
                     CalendarEvent(
                         uid_key=f"work-{work_iso}-{name}",
-                        summary=summary,
+                        summary=f"{name}(班)",
                         start_date=wdate,
                         end_date_inclusive=wdate,
                         description="\n".join(desc_lines),
                         categories=("调休补班", "班"),
+                        extra_props=(("X-APPLE-SPECIAL-DAY", "ALTERNATE-WORKDAY"),),
                     )
                 )
+                work_days_count += 1
 
     stats = {
         "years": years_sorted,
-        "rest_days": sum(1 for e in events if "休" in e.categories),
-        "work_days": sum(1 for e in events if "班" in e.categories),
+        "rest_blocks": rest_blocks,
+        "rest_days": total_rest_days,
+        "festival_days": festival_days,
+        "work_days": work_days_count,
         "total_events": len(events),
     }
     return meta, events, stats
@@ -172,7 +193,7 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
     }
 
     for year in years:
-        # 1. 24 Solar Terms
+        # 1. 24 Solar Terms (no prefix: 立春, 雨水, ...)
         overrides = official_solar_terms.get(str(year), {})
         terms = get_solar_terms_for_year(year, official_overrides=overrides)
         term_by_name = {t.name: t for t in terms}
@@ -190,7 +211,7 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
             events.append(
                 CalendarEvent(
                     uid_key=f"solar-term-{year}-{t.longitude}",
-                    summary=f"节气·{t.name}",
+                    summary=t.name,
                     start_date=t.date,
                     end_date_inclusive=t.date,
                     description="\n".join(desc_parts),
@@ -199,13 +220,13 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
             )
             counts["solar_terms"] += 1
 
-        # 寒食节 (1 day before 清明)
+        # 寒食节 (1 day before 清明, no prefix)
         hanshi_date = term_by_name["清明"].date - dt.timedelta(days=1)
         hanshi_lunar = solar_to_lunar(hanshi_date)
         events.append(
             CalendarEvent(
                 uid_key=f"traditional-{year}-hanshi",
-                summary="传统·寒食节",
+                summary="寒食节",
                 start_date=hanshi_date,
                 end_date_inclusive=hanshi_date,
                 description=f"清明节前一日，中国传统禁烟冷食、祭祖踏青之日。\n农历：{hanshi_lunar.full_name}",
@@ -214,7 +235,7 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
         )
         counts["traditional"] += 1
 
-        # 2. Traditional Chinese Lunar Festivals (non-statutory focus)
+        # 2. Traditional Chinese Lunar Festivals (no prefix: 元宵节, 龙抬头, ...)
         trad_by_date = get_traditional_festivals_for_year(year)
         covered_shuo_wang_dates = set()
         for gdate, items in sorted(trad_by_date.items()):
@@ -225,7 +246,7 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
                 events.append(
                     CalendarEvent(
                         uid_key=f"traditional-{gdate.isoformat()}-{idx}-{fname}",
-                        summary=f"传统·{fname}",
+                        summary=fname,
                         start_date=gdate,
                         end_date_inclusive=gdate,
                         description=f"{fdesc}\n农历：{ld.full_name}",
@@ -234,13 +255,13 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
                 )
                 counts["traditional"] += 1
 
-        # 3. Shujiu (数九)
+        # 3. Shujiu (数九, no prefix: 一九, 二九, ..., 九九)
         for label, s_start, s_end in compute_shujiu_for_year(year):
             extra = "（冬至起算，数九寒天开始）" if label == "一九" else ""
             events.append(
                 CalendarEvent(
                     uid_key=f"shujiu-{s_start.isoformat()}-{label}",
-                    summary=f"数九·{label}",
+                    summary=label,
                     start_date=s_start,
                     end_date_inclusive=s_start,
                     description=f"传统数九节令：{label}{extra}\n时段：{s_start.isoformat()} 至 {s_end.isoformat()}（共9天）",
@@ -249,15 +270,15 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
             )
             counts["shujiu_sanfu"] += 1
 
-        # 4. Sanfu (三伏天)
+        # 4. Sanfu (三伏天, no prefix: 初伏, 中伏, 末伏, 出伏)
         sanfu = compute_sanfu_for_year(year)
         total_fu_days = (sanfu["末伏"][1] - sanfu["初伏"][0]).days + 1
         zhongfu_days = (sanfu["中伏"][1] - sanfu["中伏"][0]).days + 1
         sanfu_specs = [
-            ("初伏", "三伏·入伏（初伏）"),
-            ("中伏", "三伏·中伏"),
-            ("末伏", "三伏·末伏"),
-            ("出伏", "三伏·出伏"),
+            ("初伏", "初伏"),
+            ("中伏", "中伏"),
+            ("末伏", "末伏"),
+            ("出伏", "出伏"),
         ]
         for key, title in sanfu_specs:
             f_start, f_end = sanfu[key]
@@ -269,9 +290,10 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
                 )
             else:
                 dur = (f_end - f_start).days + 1
+                label_extra = "（入伏）" if key == "初伏" else ""
                 desc = (
-                    f"{year}年{key}：{f_start.isoformat()} 至 {f_end.isoformat()}（共{dur}天）。\n"
-                    f"全年三伏共{total_fu_days}天（中伏{zhongfu_days}天），入伏当日干支：{gz}日。"
+                    f"{year}年{key}{label_extra}：{f_start.isoformat()} 至 {f_end.isoformat()}（共{dur}天）。\n"
+                    f"全年三伏共{total_fu_days}天（中伏{zhongfu_days}天），开始当日干支：{gz}日。"
                 )
             events.append(
                 CalendarEvent(
@@ -285,7 +307,7 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
             )
             counts["shujiu_sanfu"] += 1
 
-        # 5. Lunar 初一 (朔) / 十五 (望)
+        # 5. Lunar 初一 (朔) / 十五 (望) (no prefix: 正月初一, 三月初一, 冬月十五, ...)
         for gdate, ld in get_shuo_wang_for_gregorian_year(year):
             if gdate in covered_shuo_wang_dates:
                 continue
@@ -298,7 +320,7 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
             events.append(
                 CalendarEvent(
                     uid_key=f"lunar-phase-{gdate.isoformat()}",
-                    summary=f"农历·{ld.short_name}",
+                    summary=ld.short_name,
                     start_date=gdate,
                     end_date_inclusive=gdate,
                     description=f"{ld.full_name}{suffix}\n月相节点：{phase}",
@@ -390,29 +412,36 @@ def build_international_holidays() -> Tuple[CalendarMetadata, List[CalendarEvent
         for (date_str, key_id), items in grouped.items():
             ev_date = _parse_date(date_str)
             first = items[0]
+            raw_name: str = first["name"]
+            concise_name = raw_name.split("（")[0].split(" / ")[0].strip()
 
             if len(items) == 1 and "regions_override" not in first:
                 region = first["region"]
                 if region == "GLOBAL":
-                    summary = f"🌍 {first['name']}"
-                    desc = first["detail"]
+                    summary = concise_name
+                    desc = f"{raw_name}\n{first['detail']}" if raw_name != concise_name else first["detail"]
                     cats = ("国际通用",)
                 else:
                     rtag = region_tag_name.get(region, region)
-                    summary = f"[{rtag}] {first['name']}"
-                    desc = f"国家/地区：{full_names.get(region, rtag)}\n说明：{first['detail']}"
+                    rshort = short_labels.get(region, rtag)
+                    summary = f"{concise_name}({rshort})"
+                    desc = (
+                        f"节日：{raw_name}\n"
+                        f"国家/地区：{full_names.get(region, rtag)}\n"
+                        f"说明：{first['detail']}"
+                    )
                     cats = (rtag,)
-                uid_key = f"intl-{date_str}-{region}-{first['name']}"
+                uid_key = f"intl-{date_str}-{region}-{raw_name}"
             else:
                 # Merged multi-region holiday on the same date
                 if "regions_override" in first:
                     regions = list(first["regions_override"])
-                    detail_lines = [first["detail"]]
+                    detail_lines = [f"节日：{raw_name}", first["detail"]]
                     region_names = [full_names.get(r, r) for r in regions]
                     detail_lines.append("涵盖国家/地区：" + "、".join(region_names))
                 else:
                     regions = []
-                    detail_lines = []
+                    detail_lines = [f"节日：{raw_name}"]
                     for it in items:
                         r = it["region"]
                         if r not in regions:
@@ -420,7 +449,7 @@ def build_international_holidays() -> Tuple[CalendarMetadata, List[CalendarEvent
                         detail_lines.append(f"• {full_names.get(r, r)}：{it['detail']}")
 
                 compact_tags = "/".join(short_labels.get(r, r) for r in regions)
-                summary = f"🌍 {first['name']}（{compact_tags}）"
+                summary = f"{concise_name}({compact_tags})"
                 desc = "\n".join(detail_lines)
                 cats = tuple(region_tag_name.get(r, r) for r in regions[:5])
                 uid_key = f"intl-group-{date_str}-{key_id}"
