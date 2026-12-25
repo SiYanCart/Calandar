@@ -390,6 +390,7 @@ def build_international_holidays() -> Tuple[CalendarMetadata, List[CalendarEvent
         "TW": "台湾",
         "DE": "德国",
         "FR": "法国",
+        "EU": "欧洲",
         "CA": "加拿大",
         "AU": "澳大利亚",
     }

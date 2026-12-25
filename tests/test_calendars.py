@@ -187,20 +187,26 @@ class TestGeneratedCalendars(unittest.TestCase):
 
     def test_international_holidays_key_dates(self) -> None:
         _, events = parse_events(CALENDARS_DIR / "international-holidays.ics")
+        # Curated famous holidays only (keep compact & high-signal)
+        self.assertLessEqual(len(events), 90)
         summary_by_date: Dict[str, List[str]] = {}
         for ev in events:
             summary_by_date.setdefault(ev["DTSTART;VALUE=DATE"], []).append(ev["SUMMARY"])
 
-        self.assertTrue(any(s.startswith("元旦(") for s in summary_by_date["20260101"]))
-        self.assertTrue(any(s.startswith("圣诞节(") for s in summary_by_date["20261225"]))
-        self.assertTrue(any(s.startswith("圣诞节(") for s in summary_by_date["20271225"]))
+        self.assertIn("情人节", summary_by_date["20260214"])
         self.assertIn("情人节", summary_by_date["20270214"])
-        self.assertIn("建国纪念日(日)", summary_by_date["20270211"])
-        self.assertIn("国民休日(日)", summary_by_date["20260922"])
-        self.assertIn("美国感恩节(美)", summary_by_date["20261126"])
-        self.assertIn("美国感恩节(美)", summary_by_date["20271125"])
-        self.assertIn("屠妖节(新)", summary_by_date["20261108"])
-        self.assertIn("屠妖节(新)", summary_by_date["20271028"])
+        self.assertIn("复活节", summary_by_date["20260405"])
+        self.assertIn("复活节", summary_by_date["20270328"])
+        self.assertIn("独立日(美)", summary_by_date["20260704"])
+        self.assertIn("法国国庆日(法)", summary_by_date["20260714"])
+        self.assertIn("德国统一日(德)", summary_by_date["20261003"])
+        self.assertIn("万圣节", summary_by_date["20261031"])
+        self.assertIn("感恩节(美)", summary_by_date["20261126"])
+        self.assertIn("感恩节(美)", summary_by_date["20271125"])
+        self.assertIn("圣诞节", summary_by_date["20261225"])
+        self.assertIn("圣诞节", summary_by_date["20271225"])
+        self.assertIn("排灯节", summary_by_date["20261108"])
+        self.assertIn("排灯节", summary_by_date["20271028"])
 
     def test_ynu_calendar_2026_2027_official(self) -> None:
         _, events = parse_events(CALENDARS_DIR / "ynu-calendar.ics")
@@ -208,19 +214,25 @@ class TestGeneratedCalendars(unittest.TestCase):
         for ev in events:
             summary_by_date.setdefault(ev["DTSTART;VALUE=DATE"], []).append(ev["SUMMARY"])
 
+        # Long multi-week final exam banners must be excluded
+        for ev in events:
+            self.assertNotIn("期末考试周", ev["SUMMARY"])
+
         week_events = [
             ev
             for ev in events
-            if "第" in ev["SUMMARY"] and "周" in ev["SUMMARY"] and "期末考试周" not in ev["SUMMARY"]
+            if "第" in ev["SUMMARY"] and "周" in ev["SUMMARY"]
         ]
         self.assertEqual(len(week_events), 60)
 
         self.assertIn("云大·26秋第1周", summary_by_date["20260831"])
         self.assertIn("云大·26级本科新生军训", summary_by_date["20260831"])
         self.assertIn("云大·运动会暨秋季校园超越赛", summary_by_date["20261029"])
+        self.assertIn("云大·26秋第19周（期末考）", summary_by_date["20270104"])
         self.assertIn("云大·寒假开始", summary_by_date["20270118"])
         self.assertIn("云大·27春第1周", summary_by_date["20270222"])
         self.assertIn("云大·春季校园超越赛", summary_by_date["20270416"])
+        self.assertIn("云大·27春第19周（期末考）", summary_by_date["20270628"])
         self.assertIn("云大·暑假开始", summary_by_date["20270712"])
 
 
