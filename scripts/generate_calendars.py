@@ -183,6 +183,10 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
     events: List[CalendarEvent] = []
     years: List[int] = sorted(int(y) for y in data["years"])
     official_solar_terms: Dict[str, Dict[str, str]] = data.get("official_solar_terms", {})
+    dedup_apple = bool(data.get("deduplicate_apple_cn", False))
+    apple_builtin_names = set(data.get("apple_cn_builtin_names", [])) if dedup_apple else set()
+    # Lunar (month, day) pairs already shown as festivals in Apple's built-in cn_zh.ics
+    apple_builtin_shuo_wang = {(1, 1), (1, 15), (8, 15)} if dedup_apple else set()
 
     counts = {
         "solar_terms": 0,
@@ -193,34 +197,36 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
     }
 
     for year in years:
-        # 1. 24 Solar Terms (no prefix: 立春, 雨水, ...)
+        # 1. 24 Solar Terms (skipped when deduplicating against Apple built-in cn_zh.ics,
+        # which already includes all 24 solar terms; still computed to derive 寒食节).
         overrides = official_solar_terms.get(str(year), {})
         terms = get_solar_terms_for_year(year, official_overrides=overrides)
         term_by_name = {t.name: t for t in terms}
 
-        for t in terms:
-            ld = solar_to_lunar(t.date)
-            desc_parts = [
-                f"{year}年二十四节气：{t.name}（太阳黄经 {t.longitude}°）",
-                f"交节时刻：{t.moment_cst.strftime('%Y-%m-%d %H:%M')}（北京时间 UTC+8）",
-                f"农历：{ld.full_name}",
-                f"节气说明：{t.description}",
-            ]
-            if t.name == "秋分":
-                desc_parts.append("同日为中国农民丰收节。")
-            events.append(
-                CalendarEvent(
-                    uid_key=f"solar-term-{year}-{t.longitude}",
-                    summary=t.name,
-                    start_date=t.date,
-                    end_date_inclusive=t.date,
-                    description="\n".join(desc_parts),
-                    categories=("二十四节气",),
+        if not dedup_apple:
+            for t in terms:
+                ld = solar_to_lunar(t.date)
+                desc_parts = [
+                    f"{year}年二十四节气：{t.name}（太阳黄经 {t.longitude}°）",
+                    f"交节时刻：{t.moment_cst.strftime('%Y-%m-%d %H:%M')}（北京时间 UTC+8）",
+                    f"农历：{ld.full_name}",
+                    f"节气说明：{t.description}",
+                ]
+                if t.name == "秋分":
+                    desc_parts.append("同日为中国农民丰收节。")
+                events.append(
+                    CalendarEvent(
+                        uid_key=f"solar-term-{year}-{t.longitude}",
+                        summary=t.name,
+                        start_date=t.date,
+                        end_date_inclusive=t.date,
+                        description="\n".join(desc_parts),
+                        categories=("二十四节气",),
+                    )
                 )
-            )
-            counts["solar_terms"] += 1
+                counts["solar_terms"] += 1
 
-        # 寒食节 (1 day before 清明, no prefix)
+        # 寒食节 (1 day before 清明, not in Apple built-in calendar)
         hanshi_date = term_by_name["清明"].date - dt.timedelta(days=1)
         hanshi_lunar = solar_to_lunar(hanshi_date)
         events.append(
@@ -235,7 +241,7 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
         )
         counts["traditional"] += 1
 
-        # 2. Traditional Chinese Lunar Festivals (no prefix: 元宵节, 龙抬头, ...)
+        # 2. Traditional Chinese Lunar Festivals (deduplicated against Apple built-in)
         trad_by_date = get_traditional_festivals_for_year(year)
         covered_shuo_wang_dates = set()
         for gdate, items in sorted(trad_by_date.items()):
@@ -243,6 +249,8 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
             if ld.day in (1, 15):
                 covered_shuo_wang_dates.add(gdate)
             for idx, (fname, fdesc) in enumerate(items):
+                if fname in apple_builtin_names:
+                    continue
                 events.append(
                     CalendarEvent(
                         uid_key=f"traditional-{gdate.isoformat()}-{idx}-{fname}",
@@ -255,7 +263,7 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
                 )
                 counts["traditional"] += 1
 
-        # 3. Shujiu (数九, no prefix: 一九, 二九, ..., 九九)
+        # 3. Shujiu (数九: 一九..九九, not in Apple built-in)
         for label, s_start, s_end in compute_shujiu_for_year(year):
             extra = "（冬至起算，数九寒天开始）" if label == "一九" else ""
             events.append(
@@ -270,7 +278,7 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
             )
             counts["shujiu_sanfu"] += 1
 
-        # 4. Sanfu (三伏天, no prefix: 初伏, 中伏, 末伏, 出伏)
+        # 4. Sanfu (三伏天: 初伏/中伏/末伏/出伏, not in Apple built-in)
         sanfu = compute_sanfu_for_year(year)
         total_fu_days = (sanfu["末伏"][1] - sanfu["初伏"][0]).days + 1
         zhongfu_days = (sanfu["中伏"][1] - sanfu["中伏"][0]).days + 1
@@ -307,30 +315,29 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
             )
             counts["shujiu_sanfu"] += 1
 
-        # 5. Lunar 初一 (朔) / 十五 (望) (no prefix: 正月初一, 三月初一, 冬月十五, ...)
+        # 5. Lunar 初一 (朔) / 十五 (望) (skip dates already covered by festivals or Apple built-in)
         for gdate, ld in get_shuo_wang_for_gregorian_year(year):
             if gdate in covered_shuo_wang_dates:
                 continue
+            if not ld.is_leap and (ld.month, ld.day) in apple_builtin_shuo_wang:
+                continue
             phase = "朔日（新月）" if ld.day == 1 else "望日（满月）"
-            suffix = ""
-            if not ld.is_leap and ld.month == 1 and ld.day == 1:
-                suffix = f"（{ld.ganzhi_year}{ld.zodiac}年新春）"
-            elif not ld.is_leap and ld.month == 8 and ld.day == 15:
-                suffix = "（中秋望月）"
             events.append(
                 CalendarEvent(
                     uid_key=f"lunar-phase-{gdate.isoformat()}",
                     summary=ld.short_name,
                     start_date=gdate,
                     end_date_inclusive=gdate,
-                    description=f"{ld.full_name}{suffix}\n月相节点：{phase}",
+                    description=f"{ld.full_name}\n月相节点：{phase}",
                     categories=("农历初一十五",),
                 )
             )
             counts["lunar_shuo_wang"] += 1
 
-        # 6. Domestic fixed & nth-weekday observances
+        # 6. Domestic fixed & nth-weekday observances (skip ones already in Apple built-in)
         for obs in data.get("fixed_observances", []):
+            if obs["name"] in apple_builtin_names:
+                continue
             odate = dt.date(year, obs["month"], obs["day"])
             events.append(
                 CalendarEvent(
@@ -345,6 +352,8 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
             counts["observances"] += 1
 
         for obs in data.get("nth_weekday_observances", []):
+            if obs["name"] in apple_builtin_names:
+                continue
             odate = _nth_weekday_of_month(year, obs["month"], obs["weekday"], obs["nth"])
             events.append(
                 CalendarEvent(
@@ -360,6 +369,7 @@ def build_china_observances() -> Tuple[CalendarMetadata, List[CalendarEvent], Di
 
     stats = {
         "years": [str(y) for y in years],
+        "deduplicate_apple_cn": dedup_apple,
         **counts,
         "total_events": len(events),
     }
