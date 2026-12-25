@@ -3,28 +3,13 @@ VERSION:2.0
 PRODID:-//SiYanCart//iPhone Calendar Suite//ZH
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:国际节假日（常见国家与地区）
-X-WR-CALDESC:涵盖美国、英国、日本、韩国、新加坡、中国
- 香港、中国台湾、德国、法国、加拿大、澳大利亚及国
- 际通用节日（2026–2027年，同日跨国节日自动合并显示）
+X-WR-CALNAME:国际节假日（著名节日）
+X-WR-CALDESC:精选全球及主要国家最著名的代表性国际节日
+ （2026–2027年，精简无冗余）
 X-WR-TIMEZONE:Asia/Shanghai
 X-APPLE-CALENDAR-COLOR:#1E88E5
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
-BEGIN:VEVENT
-UID:international-holidays-5d3bfd284d49a531@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260102
-SUMMARY:元旦(美/英/日/韩/新/港/台/德/法/加/澳)
-DESCRIPTION:节日：元旦 / New Year's Day\n全球主要国家与地区
- 新年公众假期\n涵盖国家/地区：美国、英国（英格兰及
- 威尔士）、日本、韩国、新加坡、中国香港、中国台湾
- 、德国、法国、加拿大、澳大利亚
-CATEGORIES:美国,英国,日本,韩国,新加坡
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
 BEGIN:VEVENT
 UID:international-holidays-a08ccb13ef7627dc@siyancart.github.io
 DTSTAMP:20261225T000000Z
@@ -32,20 +17,21 @@ DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
 SUMMARY:成人日(日)
 DESCRIPTION:节日：成人日（成人の日）\n国家/地区：日本\n
- 说明：日本国民祝日：1月第二个星期一
+ 说明：日本著名国民祝日，每年1月第二个星期一庆祝年
+ 满成人。
 CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-2e1644858e751b55@siyancart.github.io
+UID:international-holidays-9ca1b24d5bd7e7ba@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260119
 DTEND;VALUE=DATE:20260120
-SUMMARY:马丁·路德·金纪念日(美)
-DESCRIPTION:节日：马丁·路德·金纪念日\n国家/地区：美国\n
- 说明：美国联邦假日：Martin Luther King Jr. Day（1月第三个
- 星期一）
+SUMMARY:马丁·路德·金日(美)
+DESCRIPTION:节日：马丁·路德·金日（MLK Day）\n国家/地区：
+ 美国\n说明：美国著名联邦假日，纪念民权领袖马丁·路
+ 德·金。
 CATEGORIES:美国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -57,20 +43,8 @@ DTSTART;VALUE=DATE:20260126
 DTEND;VALUE=DATE:20260127
 SUMMARY:澳大利亚日(澳)
 DESCRIPTION:节日：澳大利亚日（Australia Day）\n国家/地区：
- 澳大利亚\n说明：澳大利亚国庆日
+ 澳大利亚\n说明：澳大利亚国庆日。
 CATEGORIES:澳大利亚
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-cc95a991aeeb8c3e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260211
-DTEND;VALUE=DATE:20260212
-SUMMARY:建国纪念日(日)
-DESCRIPTION:节日：建国纪念日（建国記念の日）\n国家/地区
- ：日本\n说明：日本国民祝日
-CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -80,193 +54,46 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260214
 DTEND;VALUE=DATE:20260215
 SUMMARY:情人节
-DESCRIPTION:情人节 / Valentine's Day\n欧美及国际通用节日
+DESCRIPTION:情人节 / Valentine's Day\n全球广泛庆祝的西方传统
+ 浪漫节日。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-79503fb9c53a79c8@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260216
-DTEND;VALUE=DATE:20260217
-SUMMARY:农历除夕(台)
-DESCRIPTION:节日：农历除夕\n国家/地区：中国台湾\n说明：
- 中国台湾：农历除夕放假
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-13801612f4d6092a@siyancart.github.io
+UID:international-holidays-76f85221866f6922@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260217
 SUMMARY:总统日(美)
-DESCRIPTION:节日：总统日（华盛顿诞辰）\n国家/地区：美国
- \n说明：美国联邦假日：Washington's Birthday / Presidents' Day
+DESCRIPTION:节日：总统日（Presidents' Day）\n国家/地区：美国
+ \n说明：美国著名联邦假日（华盛顿诞辰纪念日）。
 CATEGORIES:美国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-4eed7d39fd7262ce@siyancart.github.io
+UID:international-holidays-915f3597c0efbf71@siyancart.github.io
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260216
-DTEND;VALUE=DATE:20260217
-SUMMARY:春节连假(韩)
-DESCRIPTION:节日：春节连假（설날 연휴）\n国家/地区：韩
- 国\n说明：韩国公众假日：农历新年连假（2/16–2/18）
-CATEGORIES:韩国
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:圣帕特里克节
+DESCRIPTION:圣帕特里克节 / St. Patrick's Day\n爱尔兰国庆日及
+ 欧美著名绿色狂欢文化节。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-34623bf3825fad5d@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260217
-DTEND;VALUE=DATE:20260218
-SUMMARY:农历新年初一(港/台/新/韩)
-DESCRIPTION:节日：农历新年初一\n• 中国香港：中国香港：
- 农历年初一\n• 中国台湾：中国台湾：春节初一\n• 新
- 加坡：新加坡：Chinese New Year (Day 1)\n• 韩国：韩国：春
- 节正日（설날）
-CATEGORIES:香港,台湾,新加坡,韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-d96192f0711f6d70@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260218
-DTEND;VALUE=DATE:20260219
-SUMMARY:农历新年初二(港/台/新/韩)
-DESCRIPTION:节日：农历新年初二\n• 中国香港：中国香港：
- 农历年初二\n• 中国台湾：中国台湾：春节初二\n• 新
- 加坡：新加坡：Chinese New Year (Day 2)\n• 韩国：韩国：春
- 节连假（설날 연휴）
-CATEGORIES:香港,台湾,新加坡,韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-71595c31167b8b22@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260219
-DTEND;VALUE=DATE:20260220
-SUMMARY:农历新年初三(港/台)
-DESCRIPTION:节日：农历新年初三\n• 中国香港：中国香港：
- 农历年初三\n• 中国台湾：中国台湾：春节初三
-CATEGORIES:香港,台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-55201a4b7c63b85e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260220
-DTEND;VALUE=DATE:20260221
-SUMMARY:春节假期(台)
-DESCRIPTION:节日：春节假期（初四）\n国家/地区：中国台湾
- \n说明：中国台湾：春节连假
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-27a1bcebe2f3c526@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260223
-DTEND;VALUE=DATE:20260224
-SUMMARY:天皇诞生日(日)
-DESCRIPTION:节日：天皇诞生日（天皇誕生日）\n国家/地区：
- 日本\n说明：日本国民祝日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-6a7c9720c5c674b8@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260227
-DTEND;VALUE=DATE:20260228
-SUMMARY:和平纪念日补假(台)
-DESCRIPTION:节日：和平纪念日补假\n国家/地区：中国台湾\n
- 说明：中国台湾：2/28逢周六，于前一日补假
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-e8f74d95468c5615@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260228
-DTEND;VALUE=DATE:20260301
-SUMMARY:和平纪念日(台)
-DESCRIPTION:节日：和平纪念日（228）\n国家/地区：中国台湾
- \n说明：中国台湾：二二八和平纪念日
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-8d7ce8da0dfb3377@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260301
-DTEND;VALUE=DATE:20260302
-SUMMARY:三一节(韩)
-DESCRIPTION:节日：三一节（삼일절）\n国家/地区：韩国\n说
- 明：韩国国庆日：独立运动纪念日
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-5f549faeaa1abef6@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260302
-DTEND;VALUE=DATE:20260303
-SUMMARY:三一节补休(韩)
-DESCRIPTION:节日：三一节补休（대체공휴일）\n国家/地区：
- 韩国\n说明：韩国：因三一节逢周日，顺延补休
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-a5d4c8c4a1d72002@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260308
-DTEND;VALUE=DATE:20260309
-SUMMARY:夏令时开始(美)
-DESCRIPTION:节日：夏令时开始（DST）\n国家/地区：美国\n说
- 明：美国及加拿大进入夏令时（时钟拨快1小时，与北京
- 时间差缩短1小时）
-CATEGORIES:美国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-55d453a49feabe1a@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260320
-DTEND;VALUE=DATE:20260321
-SUMMARY:春分日(日)
-DESCRIPTION:节日：春分日（春分の日）\n国家/地区：日本\n
- 说明：日本国民祝日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-8eeeccfe3ed86902@siyancart.github.io
+UID:international-holidays-e369abd74f39b374@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
-SUMMARY:开斋节(新)
-DESCRIPTION:节日：开斋节（Hari Raya Puasa）\n国家/地区：新加
- 坡\n说明：新加坡公众假期：伊斯兰历开斋节
-CATEGORIES:新加坡
+SUMMARY:开斋节
+DESCRIPTION:开斋节 / Eid al-Fitr\n伊斯兰世界最隆重的传统节
+ 日之一，标志着斋月结束（新加坡、马来西亚、印尼及
+ 中东多国法定假日）。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -277,58 +104,21 @@ DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:愚人节
 DESCRIPTION:愚人节 / April Fools' Day\n欧美及国际流行趣味节日
+ 。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-47bbb3fdb734c88d@siyancart.github.io
+UID:international-holidays-474b321236954c74@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
-SUMMARY:儿童节补假(台)
-DESCRIPTION:节日：儿童节补假\n国家/地区：中国台湾\n说明
- ：中国台湾：4/4儿童节逢周六，于4/3补假
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-b10cebb71df16cf4@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260403
-DTEND;VALUE=DATE:20260404
-SUMMARY:耶稣受难日(英/港/新/德/加/澳)
-DESCRIPTION:节日：耶稣受难日 / Good Friday\n• 英国（英格兰
- 及威尔士）：英国：Good Friday 银行假日\n• 中国香港：
- 中国香港：耶稣受难节\n• 新加坡：新加坡：Good Friday\n
- • 德国：德国：Karfreitag（全德法定假日）\n• 加拿大：
- 加拿大：Good Friday\n• 澳大利亚：澳大利亚：Good Friday
-CATEGORIES:英国,香港,新加坡,德国,加拿大
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-32510a75145721fa@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260404
-DTEND;VALUE=DATE:20260405
-SUMMARY:儿童节(台)
-DESCRIPTION:节日：儿童节\n国家/地区：中国台湾\n说明：中
- 国台湾：儿童节
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-839254df4bb1e792@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260404
-DTEND;VALUE=DATE:20260405
-SUMMARY:耶稣受难节翌日(港)
-DESCRIPTION:节日：耶稣受难节翌日\n国家/地区：中国香港\n
- 说明：中国香港公众假期
-CATEGORIES:香港
+SUMMARY:耶稣受难日
+DESCRIPTION:耶稣受难日 / Good Friday\n复活节前的星期五，欧
+ 美、香港、新加坡、澳洲、加拿大等众多国家/地区法定
+ 公众假期。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -338,61 +128,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:复活节
-DESCRIPTION:复活节 / Easter Sunday\n欧美传统基督教大节（春分
- 后首个满月后的星期日）
+DESCRIPTION:复活节 / Easter Sunday\n西方最重要的传统宗教与文
+ 化大节之一。
 CATEGORIES:国际通用
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-2bcf93fea96e7f2c@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260405
-DTEND;VALUE=DATE:20260406
-SUMMARY:民族扫墓节(台)
-DESCRIPTION:节日：民族扫墓节（清明节）\n国家/地区：中国
- 台湾\n说明：中国台湾：清明节
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-9b0fb78eca541a56@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260406
-DTEND;VALUE=DATE:20260407
-SUMMARY:复活节星期一(英/德/法/澳)
-DESCRIPTION:节日：复活节星期一 / Easter Monday\n• 英国（英
- 格兰及威尔士）：英国（英格兰及威尔士）：Easter Monday\
- n• 德国：德国：Ostermontag\n• 法国：法国：Lundi de Pâques
- \n• 澳大利亚：澳大利亚：Easter Monday
-CATEGORIES:英国,德国,法国,澳大利亚
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-40196410b866fc6a@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260406
-DTEND;VALUE=DATE:20260407
-SUMMARY:清明节翌日补假(港/台)
-DESCRIPTION:节日：清明节翌日补假\n• 中国香港：中国香港
- ：清明节逢周日，翌日订为补假\n• 中国台湾：中国台
- 湾：清明节逢周日，于周一补假
-CATEGORIES:香港,台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-44884fe3bdbae409@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260407
-DTEND;VALUE=DATE:20260408
-SUMMARY:复活节星期一翌日(港)
-DESCRIPTION:节日：复活节星期一翌日（增补假）\n国家/地区
- ：中国香港\n说明：中国香港：因清明节翌日与复活节星
- 期一重叠，顺延一日增补公众假期
-CATEGORIES:香港
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -402,7 +140,7 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:世界地球日
-DESCRIPTION:世界地球日 / Earth Day\n全球环境保护纪念日
+DESCRIPTION:世界地球日 / Earth Day\n全球性环境保护纪念日。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -414,108 +152,33 @@ DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:澳新军团日(澳)
 DESCRIPTION:节日：澳新军团日（ANZAC Day）\n国家/地区：澳大
- 利亚\n说明：澳大利亚及新西兰全国公众假期
+ 利亚\n说明：澳大利亚与新西兰最著名的全国纪念日。
 CATEGORIES:澳大利亚
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-5ac2747f6ac35318@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260429
-DTEND;VALUE=DATE:20260430
-SUMMARY:昭和日(日)
-DESCRIPTION:节日：昭和日（昭和の日）\n国家/地区：日本\n
- 说明：日本国民祝日，黄金周序幕
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-b6e7e7609eb9a503@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20260502
-SUMMARY:国际劳动节(港/台/韩/新/德/法)
-DESCRIPTION:节日：国际劳动节 / Labour Day\n中国香港、中国台
- 湾、韩国、新加坡、德国、法国等国家和地区法定劳动
- 节假日\n涵盖国家/地区：中国香港、中国台湾、韩国、
- 新加坡、德国、法国
-CATEGORIES:香港,台湾,韩国,新加坡,德国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-8dd80b445cad4d78@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260503
-DTEND;VALUE=DATE:20260504
-SUMMARY:宪法纪念日(日)
-DESCRIPTION:节日：宪法纪念日（憲法記念日）\n国家/地区：
- 日本\n说明：日本国民祝日（黄金周）
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-0126440950647338@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260504
-DTEND;VALUE=DATE:20260505
-SUMMARY:五月初银行假日(英)
-DESCRIPTION:节日：五月初银行假日\n国家/地区：英国（英格
- 兰及威尔士）\n说明：英国：Early May Bank Holiday（5月第一
- 个星期一）
-CATEGORIES:英国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-bd26a629271cd892@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260504
-DTEND;VALUE=DATE:20260505
-SUMMARY:绿之日(日)
-DESCRIPTION:节日：绿之日（みどりの日）\n国家/地区：日本
- \n说明：日本国民祝日（黄金周）
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-cb827a13f95ab0a6@siyancart.github.io
+UID:international-holidays-adb7e2c033e4683c@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
 SUMMARY:儿童节(日/韩)
 DESCRIPTION:节日：儿童节（こどもの日 / 어린이날）\n• 日
- 本：日本：こどもの日（国民祝日）\n• 韩国：韩国：
- 어린이날（公众假日）
+ 本：日本国民祝日（黄金周）\n• 韩国：韩国公众假日
 CATEGORIES:日本,韩国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-9927da6636824b96@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260506
-DTEND;VALUE=DATE:20260507
-SUMMARY:振替休日(日)
-DESCRIPTION:节日：振替休日（宪法纪念日补休）\n国家/地区
- ：日本\n说明：日本：因5/3逢周日，黄金周顺延补休
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-0529db4e8b6b49b7@siyancart.github.io
+UID:international-holidays-1971ef7b4da8d38e@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
-SUMMARY:二战欧洲胜利日(法)
-DESCRIPTION:节日：二战欧洲胜利日（VE Day）\n国家/地区：法
- 国\n说明：法国公众假期：Victoire 1945
-CATEGORIES:法国
+SUMMARY:二战欧洲胜利日(欧)
+DESCRIPTION:节日：二战欧洲胜利日（VE Day）\n国家/地区：欧
+ 洲\n说明：纪念1945年第二次世界大战欧洲战场胜利（法
+ 国法定假日）。
+CATEGORIES:欧洲
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -525,83 +188,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:母亲节
-DESCRIPTION:母亲节 / Mother's Day\n国际常见母亲节（5月第二个
- 星期日）
+DESCRIPTION:母亲节 / Mother's Day\n国际通行的母亲节（5月第二
+ 个星期日）。
 CATEGORIES:国际通用
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-e296cf688bef051a@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260514
-DTEND;VALUE=DATE:20260515
-SUMMARY:耶稣升天节(德/法)
-DESCRIPTION:节日：耶稣升天节 / Ascension Day\n• 德国：德国
- ：Christi Himmelfahrt\n• 法国：法国：Ascension
-CATEGORIES:德国,法国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-999b1d03a9227a1f@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260518
-DTEND;VALUE=DATE:20260519
-SUMMARY:维多利亚日(加)
-DESCRIPTION:节日：维多利亚日（Victoria Day）\n国家/地区：加
- 拿大\n说明：加拿大联邦假日（5月25日前最后一个星期一
- ）
-CATEGORIES:加拿大
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-e3eafce09289d3ef@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260524
-DTEND;VALUE=DATE:20260525
-SUMMARY:佛诞日(韩)
-DESCRIPTION:节日：佛诞日（부처님 오신 날）\n国家/地区：
- 韩国\n说明：韩国公众假日（农历四月初八）
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-5d662fbf82647e39@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260525
-DTEND;VALUE=DATE:20260526
-SUMMARY:佛诞补假(港/韩)
-DESCRIPTION:节日：佛诞补假\n• 中国香港：中国香港：佛诞
- 翌日补假\n• 韩国：韩国：佛诞日代替公休日
-CATEGORIES:香港,韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-48f10728b113448b@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260525
-DTEND;VALUE=DATE:20260526
-SUMMARY:圣灵降临节星期一(德/法)
-DESCRIPTION:节日：圣灵降临节星期一 / Whit Monday\n• 德国：
- 德国：Pfingstmontag\n• 法国：法国：Lundi de Pentecôte
-CATEGORIES:德国,法国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-a80627027e92c84d@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260525
-DTEND;VALUE=DATE:20260526
-SUMMARY:春季银行假日(英)
-DESCRIPTION:节日：春季银行假日（Spring Bank Holiday）\n国家/
- 地区：英国（英格兰及威尔士）\n说明：英国银行假日（
- 5月最后一个星期一）
-CATEGORIES:英国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -612,106 +201,34 @@ DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:阵亡将士纪念日(美)
 DESCRIPTION:节日：阵亡将士纪念日（Memorial Day）\n国家/地区
- ：美国\n说明：美国联邦假日（5月最后一个星期一）
+ ：美国\n说明：美国著名联邦假日（5月最后一个星期一
+ ）。
 CATEGORIES:美国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-2ffd821e601236d1@siyancart.github.io
+UID:international-holidays-b6074ea8b0b235a6@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
-SUMMARY:哈芝节(新)
-DESCRIPTION:节日：哈芝节（Hari Raya Haji）\n国家/地区：新加
- 坡\n说明：新加坡公众假期：伊斯兰历宰牲节
-CATEGORIES:新加坡
+SUMMARY:宰牲节
+DESCRIPTION:宰牲节 / Eid al-Adha\n伊斯兰教两大主要节日之一
+ （古尔邦节 / Hari Raya Haji）。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-ed72b638eed0e1c4@siyancart.github.io
+UID:international-holidays-db558e1ebc6409e0@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
-SUMMARY:卫塞节(新)
-DESCRIPTION:节日：卫塞节（Vesak Day）\n国家/地区：新加坡\n
- 说明：新加坡公众假期：佛陀诞生、成道、涅槃纪念日
-CATEGORIES:新加坡
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-9160e6215fa21d4e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260601
-DTEND;VALUE=DATE:20260602
-SUMMARY:卫塞节补假(新)
-DESCRIPTION:节日：卫塞节补假\n国家/地区：新加坡\n说明：
- 新加坡：因卫塞节逢周日，周一补假
-CATEGORIES:新加坡
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-fbc36852e0420938@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260603
-DTEND;VALUE=DATE:20260604
-SUMMARY:全国地方选举日(韩)
-DESCRIPTION:节日：全国地方选举日\n国家/地区：韩国\n说明
- ：韩国法定临时公休日（第9届全国同时地方选举）
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-2fc11118803a8ab0@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260606
-DTEND;VALUE=DATE:20260607
-SUMMARY:显忠日(韩)
-DESCRIPTION:节日：显忠日（현충일）\n国家/地区：韩国\n说
- 明：韩国公众假日：缅怀殉国先烈
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-4de08437e91255c2@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260608
-DTEND;VALUE=DATE:20260609
-SUMMARY:国王诞辰日(澳)
-DESCRIPTION:节日：国王诞辰日（King's Birthday）\n国家/地区：
- 澳大利亚\n说明：澳大利亚大部分州公众假期（6月第二
- 个星期一）
-CATEGORIES:澳大利亚
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-5feafc4d29e79e4f@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:六月节(美)
-DESCRIPTION:节日：六月节（Juneteenth）\n国家/地区：美国\n说
- 明：美国联邦假日：全国独立纪念日（解放奴隶纪念日
- ）
-CATEGORIES:美国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-3a275e8b48fc3294@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260619
-DTEND;VALUE=DATE:20260620
-SUMMARY:端午节(港/台)
-DESCRIPTION:节日：端午节\n• 中国香港：中国香港公众假期
- \n• 中国台湾：中国台湾国定假日
-CATEGORIES:香港,台湾
+SUMMARY:卫塞节
+DESCRIPTION:卫塞节 / Vesak Day\n联合国承认的佛教重大节日，
+ 纪念佛陀诞生、成道与涅槃（新加坡、泰国、斯里兰卡
+ 等法定假日）。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -721,8 +238,8 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:父亲节
-DESCRIPTION:父亲节 / Father's Day\n国际常见父亲节（6月第三个
- 星期日）
+DESCRIPTION:父亲节 / Father's Day\n国际通行的父亲节（6月第三
+ 个星期日）。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -734,81 +251,44 @@ DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:加拿大日(加)
 DESCRIPTION:节日：加拿大日（Canada Day）\n国家/地区：加拿
- 大\n说明：加拿大国庆日
+ 大\n说明：加拿大国庆日。
 CATEGORIES:加拿大
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-4f8514bb39390e2d@siyancart.github.io
+UID:international-holidays-93b1446df16f566d@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
-SUMMARY:香港特别行政区成立纪念日(港)
-DESCRIPTION:节日：香港特别行政区成立纪念日\n国家/地区：
- 中国香港\n说明：中国香港公众假期（香港回归纪念日）
+SUMMARY:香港回归纪念日(港)
+DESCRIPTION:节日：香港回归纪念日\n国家/地区：中国香港\n
+ 说明：中国香港特别行政区成立纪念日（公众假期）。
 CATEGORIES:香港
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-e948d6a10e1b0eba@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260703
-DTEND;VALUE=DATE:20260704
-SUMMARY:独立日补休(美)
-DESCRIPTION:节日：独立日补休（Observed）\n国家/地区：美国\
- n说明：美国联邦假日补休：7/4独立日逢周六，联邦机构
- 于周五7/3放假
-CATEGORIES:美国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-3cfe27e75175927e@siyancart.github.io
+UID:international-holidays-24a6b1085a46e0b5@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
-SUMMARY:美国独立日(美)
-DESCRIPTION:节日：美国独立日（Independence Day）\n国家/地区
- ：美国\n说明：美国国庆日
+SUMMARY:独立日(美)
+DESCRIPTION:节日：独立日（Independence Day）\n国家/地区：美
+ 国\n说明：美国国庆日（7月4日）。
 CATEGORIES:美国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-b07286a37efbbd3b@siyancart.github.io
+UID:international-holidays-cae985bbf14fc85a@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260714
 DTEND;VALUE=DATE:20260715
 SUMMARY:法国国庆日(法)
-DESCRIPTION:节日：法国国庆日（巴士底日）\n国家/地区：法
- 国\n说明：法国公众假期：Fête nationale / Bastille Day
+DESCRIPTION:节日：法国国庆日（Bastille Day）\n国家/地区：法
+ 国\n说明：法国国庆日（巴士底日）。
 CATEGORIES:法国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-d183f9a6506c4032@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260717
-DTEND;VALUE=DATE:20260718
-SUMMARY:制宪节(韩)
-DESCRIPTION:节日：制宪节（제헌절）\n国家/地区：韩国\n说
- 明：韩国法定公众假日
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-fe7309cd76b0374f@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260720
-DTEND;VALUE=DATE:20260721
-SUMMARY:海之日(日)
-DESCRIPTION:节日：海之日（海の日）\n国家/地区：日本\n说
- 明：日本国民祝日（7月第三个星期一）
-CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -819,32 +299,8 @@ DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:新加坡国庆日(新)
 DESCRIPTION:节日：新加坡国庆日（National Day）\n国家/地区：
- 新加坡\n说明：新加坡国庆日
+ 新加坡\n说明：新加坡国庆日。
 CATEGORIES:新加坡
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-6242b2e8429fbc9f@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260810
-DTEND;VALUE=DATE:20260811
-SUMMARY:新加坡国庆日补假(新)
-DESCRIPTION:节日：新加坡国庆日补假\n国家/地区：新加坡\n
- 说明：新加坡：因8/9逢周日，周一补假
-CATEGORIES:新加坡
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-cb1b085bb159d020@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260811
-DTEND;VALUE=DATE:20260812
-SUMMARY:山之日(日)
-DESCRIPTION:节日：山之日（山の日）\n国家/地区：日本\n说
- 明：日本国民祝日
-CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -855,216 +311,33 @@ DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:光复节(韩)
 DESCRIPTION:节日：光复节（광복절）\n国家/地区：韩国\n说
- 明：韩国国庆日：纪念独立光复
+ 明：韩国国庆日，纪念1945年独立光复。
 CATEGORIES:韩国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-0d74cb3ced30a2f0@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260815
-DTEND;VALUE=DATE:20260816
-SUMMARY:圣母升天节(法)
-DESCRIPTION:节日：圣母升天节（Assomption）\n国家/地区：法
- 国\n说明：法国公众假期
-CATEGORIES:法国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-8bea7517ef40d43c@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260817
-DTEND;VALUE=DATE:20260818
-SUMMARY:光复节补休(韩)
-DESCRIPTION:节日：光复节补休（대체공휴일）\n国家/地区：
- 韩国\n说明：韩国：因8/15逢周六，周一补休
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-1f1dbdb0f7e64aa3@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260831
-DTEND;VALUE=DATE:20260901
-SUMMARY:夏季银行假日(英)
-DESCRIPTION:节日：夏季银行假日（Summer Bank Holiday）\n国家/
- 地区：英国（英格兰及威尔士）\n说明：英国（英格兰及
- 威尔士）银行假日（8月最后一个星期一）
-CATEGORIES:英国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-4b2ae2b6014cead6@siyancart.github.io
+UID:international-holidays-8febd68b52239383@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:北美劳工节(美/加)
 DESCRIPTION:节日：北美劳工节 / Labor Day\n• 美国：美国联邦
- 假日：Labor Day（9月第一个星期一）\n• 加拿大：加拿大
- 联邦假日：Labour Day（9月第一个星期一）
+ 假日（9月第一个星期一）\n• 加拿大：加拿大联邦假日
+ （9月第一个星期一）
 CATEGORIES:美国,加拿大
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-03cf547662bc3e22@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260921
-DTEND;VALUE=DATE:20260922
-SUMMARY:敬老日(日)
-DESCRIPTION:节日：敬老日（敬老の日）\n国家/地区：日本\n
- 说明：日本国民祝日（9月第三个星期一）
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-30a78c234f7f9a59@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260922
-DTEND;VALUE=DATE:20260923
-SUMMARY:国民休日(日)
-DESCRIPTION:节日：国民休日（白银周连休）\n国家/地区：日
- 本\n说明：日本：夹在敬老日与秋分日之间的法定国民休
- 日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-e1e824c80426f230@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260923
-DTEND;VALUE=DATE:20260924
-SUMMARY:秋分日(日)
-DESCRIPTION:节日：秋分日（秋分の日）\n国家/地区：日本\n
- 说明：日本国民祝日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-d96cc8d263fd85fa@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
-SUMMARY:中秋连假(韩)
-DESCRIPTION:节日：中秋连假（추석 연휴）\n国家/地区：韩
- 国\n说明：韩国公众假日：秋夕连假（9/24–9/26）
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-0cbe81cd7b9f449d@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20260926
-SUMMARY:中秋节(韩/台)
-DESCRIPTION:节日：中秋节 / 秋夕（추석）\n• 韩国：韩国：
- 秋夕正日（추석）\n• 中国台湾：中国台湾：中秋节国
- 定假日
-CATEGORIES:韩国,台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-386e385a8c7872a9@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260926
-DTEND;VALUE=DATE:20260927
-SUMMARY:中秋节翌日(港)
-DESCRIPTION:节日：中秋节翌日\n国家/地区：中国香港\n说明
- ：中国香港公众假期
-CATEGORIES:香港
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-067ab34fd21b2550@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260926
-DTEND;VALUE=DATE:20260927
-SUMMARY:中秋连假(韩)
-DESCRIPTION:节日：中秋连假（추석 연휴）\n国家/地区：韩
- 国\n说明：韩国公众假日：秋夕连假
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-f162df536d5f5e3b@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-SUMMARY:教师节(台)
-DESCRIPTION:节日：教师节（孔子诞辰纪念日）\n国家/地区：
- 中国台湾\n说明：中国台湾国定假日
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-e86013321ab44c84@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:国庆日(港)
-DESCRIPTION:节日：国庆日\n国家/地区：中国香港\n说明：中
- 国香港公众假期
-CATEGORIES:香港
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-ad2bf3ad9816320f@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261003
-DTEND;VALUE=DATE:20261004
-SUMMARY:开天节(韩)
-DESCRIPTION:节日：开天节（개천절）\n国家/地区：韩国\n说
- 明：韩国国庆日
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-8e79d9092ca03fb7@siyancart.github.io
+UID:international-holidays-124401a3b7cf8d08@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:德国统一日(德)
-DESCRIPTION:节日：德国统一日（Tag der Deutschen Einheit）\n国家
- /地区：德国\n说明：德国国庆日
+DESCRIPTION:节日：德国统一日（German Unity Day）\n国家/地区
+ ：德国\n说明：德国国庆日，纪念1990年两德统一。
 CATEGORIES:德国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-548a688b7affd137@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-SUMMARY:开天节补休(韩)
-DESCRIPTION:节日：开天节补休（대체공휴일）\n国家/地区：
- 韩国\n说明：韩国：因10/3逢周六，周一补休
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-18699c1cea941c49@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-SUMMARY:双十节补假(台)
-DESCRIPTION:节日：双十节补假\n国家/地区：中国台湾\n说明
- ：中国台湾：10/10逢周六，周五补假
-CATEGORIES:台湾
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1075,32 +348,8 @@ DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:韩文日(韩)
 DESCRIPTION:节日：韩文日（한글날）\n国家/地区：韩国\n说
- 明：韩国国庆日：训民正音颁布纪念日
+ 明：韩国著名国庆日，纪念训民正音颁布。
 CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-d1e3a7808931c6ed@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-SUMMARY:双十节(台)
-DESCRIPTION:节日：双十节\n国家/地区：中国台湾\n说明：中
- 国台湾法定假日
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-d8119f24a4a9b424@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-SUMMARY:体育日(日)
-DESCRIPTION:节日：体育日（スポーツの日）\n国家/地区：日
- 本\n说明：日本国民祝日（10月第二个星期一）
-CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1111,165 +360,57 @@ DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:加拿大感恩节(加)
 DESCRIPTION:节日：加拿大感恩节（Thanksgiving）\n国家/地区：
- 加拿大\n说明：加拿大联邦假日（10月第二个星期一）
+ 加拿大\n说明：加拿大联邦假日（10月第二个星期一）。
 CATEGORIES:加拿大
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-317efe45f9e14435@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-SUMMARY:哥伦布日(美)
-DESCRIPTION:节日：哥伦布日 / 原住民日\n国家/地区：美国\n
- 说明：美国联邦假日：Columbus Day（10月第二个星期一）
-CATEGORIES:美国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-47ddce33b93badf3@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-SUMMARY:重阳节翌日补假(港)
-DESCRIPTION:节日：重阳节翌日补假\n国家/地区：中国香港\n
- 说明：中国香港：重阳节逢周日，翌日补假
-CATEGORIES:香港
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-f4d77afe85f7358e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-SUMMARY:台湾光复节(台)
-DESCRIPTION:节日：台湾光复节\n国家/地区：中国台湾\n说明
- ：中国台湾国定假日
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-ef4cc1e2ee291ee3@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:台湾光复节补假(台)
-DESCRIPTION:节日：台湾光复节补假\n国家/地区：中国台湾\n
- 说明：中国台湾：10/25逢周日，周一补假
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-45221a4dc7cdc5f7@siyancart.github.io
+UID:international-holidays-bda363a2eddbfd20@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:万圣节前夜
-DESCRIPTION:万圣节前夜 / Halloween\n欧美传统万圣节
+SUMMARY:万圣节
+DESCRIPTION:万圣节 / Halloween\n欧美著名万圣节前夜。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-f95a080cd0147b87@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:夏令时结束(美)
-DESCRIPTION:节日：夏令时结束（恢复冬令时）\n国家/地区：
- 美国\n说明：美国及加拿大结束夏令时（时钟拨慢1小时
- ）
-CATEGORIES:美国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-9d4162b4f1c17a25@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:诸圣节(法)
-DESCRIPTION:节日：诸圣节（Toussaint）\n国家/地区：法国\n说
- 明：法国公众假期
-CATEGORIES:法国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-3a45e28037c971c6@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:文化日(日)
-DESCRIPTION:节日：文化日（文化の日）\n国家/地区：日本\n
- 说明：日本国民祝日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-ba2a44b5bce575e0@siyancart.github.io
+UID:international-holidays-7051cec93f0ebba4@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:屠妖节(新)
-DESCRIPTION:节日：屠妖节（Deepavali）\n国家/地区：新加坡\n
- 说明：新加坡公众假期：印度排灯节
-CATEGORIES:新加坡
+SUMMARY:排灯节
+DESCRIPTION:排灯节 / Diwali\n印度及东南亚最著名的传统“光
+ 明节”（印度、新加坡、马来西亚等重要节日）。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-6d7f05dfd2475196@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:屠妖节补假(新)
-DESCRIPTION:节日：屠妖节补假\n国家/地区：新加坡\n说明：
- 新加坡：因屠妖节逢周日，周一补假
-CATEGORIES:新加坡
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-0c42faceade0caea@siyancart.github.io
+UID:international-holidays-33eaadf3d4a12e20@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
-SUMMARY:退伍军人节(美/加/法)
-DESCRIPTION:节日：退伍军人节 / 停战纪念日\n• 美国：美国
- ：Veterans Day（退伍军人节）\n• 加拿大：加拿大：Remembra
- nce Day（阵亡将士纪念日）\n• 法国：法国：Armistice 1918
- （一战停战日）
-CATEGORIES:美国,加拿大,法国
+SUMMARY:停战纪念日(美/法/加)
+DESCRIPTION:节日：停战纪念日 / 退伍军人节\n• 美国：美国
+ ：Veterans Day（退伍军人节）\n• 法国：法国：Armistice 1918
+ （一战停战日）\n• 加拿大：加拿大：Remembrance Day（阵
+ 亡将士纪念日）
+CATEGORIES:美国,法国,加拿大
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-80aa327546bffd7f@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:勤劳感谢日(日)
-DESCRIPTION:节日：勤劳感谢日（勤労感謝の日）\n国家/地区
- ：日本\n说明：日本国民祝日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-3de69287dfaeed5d@siyancart.github.io
+UID:international-holidays-74d56f2621312fec@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-SUMMARY:美国感恩节(美)
-DESCRIPTION:节日：美国感恩节（Thanksgiving）\n国家/地区：美
- 国\n说明：美国联邦假日（11月第四个星期四）
+SUMMARY:感恩节(美)
+DESCRIPTION:节日：感恩节（Thanksgiving）\n国家/地区：美国\n
+ 说明：美国最著名的传统家庭大节（11月第四个星期四）
+ 。
 CATEGORIES:美国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1280,8 +421,8 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:黑色星期五
-DESCRIPTION:黑色星期五 / Black Friday\n美国感恩节次日，欧美
- 年度购物季开启
+DESCRIPTION:黑色星期五 / Black Friday\n美国感恩节次日，全球
+ 知名的年度购物季开启日。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1292,51 +433,32 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:平安夜
-DESCRIPTION:平安夜 / Christmas Eve\n圣诞节前夕
+DESCRIPTION:平安夜 / Christmas Eve\n圣诞节前夕。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-3ed5e5b6aa9a9fed@siyancart.github.io
+UID:international-holidays-3efa387ffe774718@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:圣诞节(美/英/韩/新/港/台/德/法/加/澳)
-DESCRIPTION:节日：圣诞节 / Christmas Day\n欧美及亚太主要国家
- 与地区公众假期（中国台湾同日为行宪纪念日）\n涵盖国
- 家/地区：美国、英国（英格兰及威尔士）、韩国、新加
- 坡、中国香港、中国台湾、德国、法国、加拿大、澳大
- 利亚
-CATEGORIES:美国,英国,韩国,新加坡,香港
+SUMMARY:圣诞节
+DESCRIPTION:圣诞节 / Christmas Day\n欧美及全球众多国家与地区
+ 最重要的传统大节与公众假期。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-b471061b6688badc@siyancart.github.io
+UID:international-holidays-5e9b327906654aff@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:节礼日(英/港/德/加/澳)
-DESCRIPTION:节日：节礼日 / Boxing Day\n• 英国（英格兰及威
- 尔士）：英国：Boxing Day（12/26逢周六，12/28补假）\n• 中
- 国香港：中国香港：圣诞节后第一个周日\n• 德国：德
- 国：Zweiter Weihnachtsfeiertag（圣诞节第二天）\n• 加拿大：
- 加拿大：Boxing Day\n• 澳大利亚：澳大利亚：Boxing Day
-CATEGORIES:英国,香港,德国,加拿大,澳大利亚
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-fe136afa355962ba@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:节礼日补假(英)
-DESCRIPTION:节日：节礼日补假（Substitute）\n国家/地区：英
- 国（英格兰及威尔士）\n说明：英国（英格兰及威尔士）
- 银行假日补休
-CATEGORIES:英国
+SUMMARY:节礼日
+DESCRIPTION:节礼日 / Boxing Day\n英国、加拿大、澳大利亚、中
+ 国香港、德国等国家与地区圣诞节次日公众假期。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1346,22 +468,8 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:跨年夜
-DESCRIPTION:跨年夜 / New Year's Eve\n公历岁末迎新夜
+DESCRIPTION:跨年夜 / New Year's Eve\n公历岁末迎新夜。
 CATEGORIES:国际通用
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-97673f80b931d63e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:元旦(美/英/日/韩/新/港/台/德/法/加/澳)
-DESCRIPTION:节日：元旦 / New Year's Day\n全球主要国家与地区
- 新年公众假期\n涵盖国家/地区：美国、英国（英格兰及
- 威尔士）、日本、韩国、新加坡、中国香港、中国台湾
- 、德国、法国、加拿大、澳大利亚
-CATEGORIES:美国,英国,日本,韩国,新加坡
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1372,19 +480,21 @@ DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:成人日(日)
 DESCRIPTION:节日：成人日（成人の日）\n国家/地区：日本\n
- 说明：日本国民祝日：1月第二个星期一
+ 说明：日本著名国民祝日，每年1月第二个星期一庆祝年
+ 满成人。
 CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-30cdb0fc0a40faae@siyancart.github.io
+UID:international-holidays-119318e742fe8c6d@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:马丁·路德·金纪念日(美)
-DESCRIPTION:节日：马丁·路德·金纪念日\n国家/地区：美国\n
- 说明：美国联邦假日：Martin Luther King Jr. Day
+SUMMARY:马丁·路德·金日(美)
+DESCRIPTION:节日：马丁·路德·金日（MLK Day）\n国家/地区：
+ 美国\n说明：美国著名联邦假日，纪念民权领袖马丁·路
+ 德·金。
 CATEGORIES:美国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1396,112 +506,8 @@ DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:澳大利亚日(澳)
 DESCRIPTION:节日：澳大利亚日（Australia Day）\n国家/地区：
- 澳大利亚\n说明：澳大利亚国庆日
+ 澳大利亚\n说明：澳大利亚国庆日。
 CATEGORIES:澳大利亚
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-aad9062c8bfc8cac@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:小年夜(台)
-DESCRIPTION:节日：小年夜（春节连假开始）\n国家/地区：中
- 国台湾\n说明：中国台湾：农历腊月廿八小年夜放假（连
- 假2/4–2/10共7天）
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-0c2cf9e1272f5f9d@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-SUMMARY:农历除夕(台)
-DESCRIPTION:节日：农历除夕\n国家/地区：中国台湾\n说明：
- 中国台湾：农历除夕
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-3ade844d4db2d71d@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:农历新年初一(港/台/新/韩)
-DESCRIPTION:节日：农历新年初一\n• 中国香港：中国香港：
- 农历年初一\n• 中国台湾：中国台湾：春节初一\n• 新
- 加坡：新加坡：Chinese New Year (Day 1)\n• 韩国：韩国：春
- 节连假首日（2027韩国以2/7为설날正日，连假2/6–2/9）
-CATEGORIES:香港,台湾,新加坡,韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-451806e88ceebaaf@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
-SUMMARY:农历新年初二(台/新/韩)
-DESCRIPTION:节日：农历新年初二\n• 中国台湾：中国台湾：
- 春节初二\n• 新加坡：新加坡：Chinese New Year (Day 2)\n• 
- 韩国：韩国：春节正日（설날）
-CATEGORIES:台湾,新加坡,韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-a00728d10e1cbee5@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:农历新年初三(港/台/新/韩)
-DESCRIPTION:节日：农历新年初三 / 新加坡补假\n• 中国香港
- ：中国香港：农历年初三\n• 中国台湾：中国台湾：春
- 节初三\n• 新加坡：新加坡：春节补假（in lieu）\n• 韩
- 国：韩国：春节连假
-CATEGORIES:香港,台湾,新加坡,韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-1b318199e1d9e12e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-SUMMARY:农历新年补假(港/台/韩)
-DESCRIPTION:节日：农历新年补假\n• 中国香港：中国香港：
- 年初四补假（因年初二逢周日）\n• 中国台湾：中国台
- 湾：春节补假（初四）\n• 韩国：韩国：春节代替公休
- 日
-CATEGORIES:香港,台湾,韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-eb498c6d74e655c5@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:春节补假(台)
-DESCRIPTION:节日：春节补假（初五）\n国家/地区：中国台湾
- \n说明：中国台湾：因初一、初二逢周末，2/9–2/10补假
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-b4c9cb7143bd7e21@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:建国纪念日(日)
-DESCRIPTION:节日：建国纪念日（建国記念の日）\n国家/地区
- ：日本\n说明：日本国民祝日
-CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1511,143 +517,59 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:情人节
-DESCRIPTION:情人节 / Valentine's Day\n欧美及国际通用节日
+DESCRIPTION:情人节 / Valentine's Day\n全球广泛庆祝的西方传统
+ 浪漫节日。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-218b927ef6555b68@siyancart.github.io
+UID:international-holidays-afabc7fae5859052@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:总统日(美)
-DESCRIPTION:节日：总统日（华盛顿诞辰）\n国家/地区：美国
- \n说明：美国联邦假日：Washington's Birthday / Presidents' Day
+DESCRIPTION:节日：总统日（Presidents' Day）\n国家/地区：美国
+ \n说明：美国著名联邦假日（华盛顿诞辰纪念日）。
 CATEGORIES:美国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-ff702ffabcdcc422@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:天皇诞生日(日)
-DESCRIPTION:节日：天皇诞生日（天皇誕生日）\n国家/地区：
- 日本\n说明：日本国民祝日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-24c1a2b5bce2c276@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:和平纪念日(台)
-DESCRIPTION:节日：和平纪念日（228）\n国家/地区：中国台湾
- \n说明：中国台湾：二二八和平纪念日
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-39c706f4a55b4175@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:三一节(韩)
-DESCRIPTION:节日：三一节（삼일절）\n国家/地区：韩国\n说
- 明：韩国国庆日：独立运动纪念日
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-b60147bb3395afa3@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:和平纪念日补假(台)
-DESCRIPTION:节日：和平纪念日补假\n国家/地区：中国台湾\n
- 说明：中国台湾：因2/28逢周日，周一补假
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-020b21cce1815913@siyancart.github.io
+UID:international-holidays-18e53fa5852750aa@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:开斋节(新)
-DESCRIPTION:节日：开斋节（Hari Raya Puasa）\n国家/地区：新加
- 坡\n说明：新加坡公众假期：伊斯兰历开斋节
-CATEGORIES:新加坡
+SUMMARY:开斋节
+DESCRIPTION:开斋节 / Eid al-Fitr\n伊斯兰世界最隆重的传统节
+ 日之一，标志着斋月结束（新加坡、马来西亚、印尼及
+ 中东多国法定假日）。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-acd933bb4ff4bc46@siyancart.github.io
+UID:international-holidays-a8d12bd6e06b4606@siyancart.github.io
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:夏令时开始(美)
-DESCRIPTION:节日：夏令时开始（DST）\n国家/地区：美国\n说
- 明：美国及加拿大进入夏令时（时钟拨快1小时）
-CATEGORIES:美国
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:圣帕特里克节
+DESCRIPTION:圣帕特里克节 / St. Patrick's Day\n爱尔兰国庆日及
+ 欧美著名绿色狂欢文化节。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-f3c64ea22ce1e3b8@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
-SUMMARY:春分日(日)
-DESCRIPTION:节日：春分日（春分の日）\n国家/地区：日本\n
- 说明：日本国民祝日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-017a96b054b20a68@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
-SUMMARY:振替休日(日)
-DESCRIPTION:节日：振替休日（春分日补休）\n国家/地区：日
- 本\n说明：日本：因春分日逢周日，周一补休
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-2603cb94b588c203@siyancart.github.io
+UID:international-holidays-3e7f084346485669@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-SUMMARY:耶稣受难日(英/港/新/德/加/澳)
-DESCRIPTION:节日：耶稣受难日 / Good Friday\n• 英国（英格兰
- 及威尔士）：英国：Good Friday\n• 中国香港：中国香港：
- 耶稣受难节\n• 新加坡：新加坡：Good Friday\n• 德国：德
- 国：Karfreitag\n• 加拿大：加拿大：Good Friday\n• 澳大利
- 亚：澳大利亚：Good Friday
-CATEGORIES:英国,香港,新加坡,德国,加拿大
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-d84d21a7a6c624cb@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
-SUMMARY:耶稣受难节翌日(港)
-DESCRIPTION:节日：耶稣受难节翌日\n国家/地区：中国香港\n
- 说明：中国香港公众假期
-CATEGORIES:香港
+SUMMARY:耶稣受难日
+DESCRIPTION:耶稣受难日 / Good Friday\n复活节前的星期五，欧
+ 美、香港、新加坡、澳洲、加拿大等众多国家/地区法定
+ 公众假期。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1657,23 +579,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:复活节
-DESCRIPTION:复活节 / Easter Sunday\n欧美传统基督教大节
+DESCRIPTION:复活节 / Easter Sunday\n西方最重要的传统宗教与文
+ 化大节之一。
 CATEGORIES:国际通用
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-001792ade9ff7ca1@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
-SUMMARY:复活节星期一(英/港/德/法/澳)
-DESCRIPTION:节日：复活节星期一 / Easter Monday\n• 英国（英
- 格兰及威尔士）：英国（英格兰及威尔士）：Easter Monday\
- n• 中国香港：中国香港：复活节星期一\n• 德国：德国
- ：Ostermontag\n• 法国：法国：Lundi de Pâques\n• 澳大利亚
- ：澳大利亚：Easter Monday
-CATEGORIES:英国,香港,德国,法国,澳大利亚
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1684,43 +592,8 @@ DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:愚人节
 DESCRIPTION:愚人节 / April Fools' Day\n欧美及国际流行趣味节日
+ 。
 CATEGORIES:国际通用
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-fcda0783ead01bcc@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
-SUMMARY:儿童节(台)
-DESCRIPTION:节日：儿童节\n国家/地区：中国台湾\n说明：中
- 国台湾：儿童节（4/6补假）
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-ec8886c6545723c6@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270405
-DTEND;VALUE=DATE:20270406
-SUMMARY:清明节(港/台)
-DESCRIPTION:节日：清明节\n• 中国香港：中国香港公众假期
- \n• 中国台湾：中国台湾国定假日
-CATEGORIES:香港,台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-df84227c8da39dd6@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270406
-DTEND;VALUE=DATE:20270407
-SUMMARY:儿童节补假(台)
-DESCRIPTION:节日：儿童节补假\n国家/地区：中国台湾\n说明
- ：中国台湾：4/4儿童节逢周日，于4/6周二补假
-CATEGORIES:台湾
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1730,7 +603,7 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:世界地球日
-DESCRIPTION:世界地球日 / Earth Day\n全球环境保护纪念日
+DESCRIPTION:世界地球日 / Earth Day\n全球性环境保护纪念日。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1742,94 +615,8 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:澳新军团日(澳)
 DESCRIPTION:节日：澳新军团日（ANZAC Day）\n国家/地区：澳大
- 利亚\n说明：澳大利亚及新西兰公众假期
+ 利亚\n说明：澳大利亚与新西兰最著名的全国纪念日。
 CATEGORIES:澳大利亚
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-53ee30013e15967b@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270429
-DTEND;VALUE=DATE:20270430
-SUMMARY:昭和日(日)
-DESCRIPTION:节日：昭和日（昭和の日）\n国家/地区：日本\n
- 说明：日本国民祝日，黄金周序幕
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-37775030c7edc053@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270430
-DTEND;VALUE=DATE:20270501
-SUMMARY:劳动节补假(台)
-DESCRIPTION:节日：劳动节补假\n国家/地区：中国台湾\n说明
- ：中国台湾：5/1劳动节逢周六，4/30周五补假
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-a2ba9abf6fc9c44b@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
-SUMMARY:国际劳动节(港/台/韩/新/德/法)
-DESCRIPTION:节日：国际劳动节 / Labour Day\n中国香港、中国台
- 湾、韩国、新加坡、德国、法国等国家和地区法定劳动
- 节假日\n涵盖国家/地区：中国香港、中国台湾、韩国、
- 新加坡、德国、法国
-CATEGORIES:香港,台湾,韩国,新加坡,德国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-23993ebe14713618@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
-SUMMARY:五月初银行假日(英)
-DESCRIPTION:节日：五月初银行假日\n国家/地区：英国（英格
- 兰及威尔士）\n说明：英国：Early May Bank Holiday
-CATEGORIES:英国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-87ace3ebfef89f22@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
-SUMMARY:劳动节补休(韩)
-DESCRIPTION:节日：劳动节补休（대체공휴일）\n国家/地区：
- 韩国\n说明：韩国：因5/1劳动节逢周六，周一补休
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-fc3d371108b43a47@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270503
-DTEND;VALUE=DATE:20270504
-SUMMARY:宪法纪念日(日)
-DESCRIPTION:节日：宪法纪念日（憲法記念日）\n国家/地区：
- 日本\n说明：日本国民祝日（黄金周）
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-c823b961ed4d48f5@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270504
-DTEND;VALUE=DATE:20270505
-SUMMARY:绿之日(日)
-DESCRIPTION:节日：绿之日（みどりの日）\n国家/地区：日本
- \n说明：日本国民祝日（黄金周）
-CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1840,32 +627,21 @@ DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:儿童节(日/韩)
 DESCRIPTION:节日：儿童节（こどもの日 / 어린이날）\n• 日
- 本：日本：こどもの日\n• 韩国：韩国：어린이날
+ 本：日本国民祝日（黄金周）\n• 韩国：韩国公众假日
 CATEGORIES:日本,韩国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-d9b2740172cbaf0e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270506
-DTEND;VALUE=DATE:20270507
-SUMMARY:耶稣升天节(德/法)
-DESCRIPTION:节日：耶稣升天节 / Ascension Day\n• 德国：德国
- ：Christi Himmelfahrt\n• 法国：法国：Ascension
-CATEGORIES:德国,法国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-0a01fc67ceb4c65f@siyancart.github.io
+UID:international-holidays-a4a06a24bc7121c6@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:二战欧洲胜利日(法)
-DESCRIPTION:节日：二战欧洲胜利日（VE Day）\n国家/地区：法
- 国\n说明：法国公众假期：Victoire 1945
-CATEGORIES:法国
+SUMMARY:二战欧洲胜利日(欧)
+DESCRIPTION:节日：二战欧洲胜利日（VE Day）\n国家/地区：欧
+ 洲\n说明：纪念1945年第二次世界大战欧洲战场胜利（法
+ 国法定假日）。
+CATEGORIES:欧洲
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1875,83 +651,34 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:母亲节
-DESCRIPTION:母亲节 / Mother's Day\n国际常见母亲节（5月第二个
- 星期日）
+DESCRIPTION:母亲节 / Mother's Day\n国际通行的母亲节（5月第二
+ 个星期日）。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-2348e16d1e0da721@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270513
-DTEND;VALUE=DATE:20270514
-SUMMARY:佛诞日(港/韩)
-DESCRIPTION:节日：佛诞日 / 浴佛节\n• 中国香港：中国香港
- ：佛诞公众假期\n• 韩国：韩国：佛诞日（부처님 오신 
- 날）
-CATEGORIES:香港,韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-4a9e61cc63e2496f@siyancart.github.io
+UID:international-holidays-66838ad39176b433@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
-SUMMARY:哈芝节(新)
-DESCRIPTION:节日：哈芝节（Hari Raya Haji）\n国家/地区：新加
- 坡\n说明：新加坡公众假期：伊斯兰历宰牲节
-CATEGORIES:新加坡
+SUMMARY:宰牲节
+DESCRIPTION:宰牲节 / Eid al-Adha\n伊斯兰教两大主要节日之一
+ （古尔邦节 / Hari Raya Haji）。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-0b4836a9340f689b@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270517
-DTEND;VALUE=DATE:20270518
-SUMMARY:圣灵降临节星期一(德/法)
-DESCRIPTION:节日：圣灵降临节星期一 / Whit Monday\n• 德国：
- 德国：Pfingstmontag\n• 法国：法国：Lundi de Pentecôte
-CATEGORIES:德国,法国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-e0bb4e8dcefdf0d5@siyancart.github.io
+UID:international-holidays-6ec35c4bde5567eb@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
-SUMMARY:卫塞节(新)
-DESCRIPTION:节日：卫塞节（Vesak Day）\n国家/地区：新加坡\n
- 说明：新加坡公众假期
-CATEGORIES:新加坡
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-347209958a4b1022@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270524
-DTEND;VALUE=DATE:20270525
-SUMMARY:维多利亚日(加)
-DESCRIPTION:节日：维多利亚日（Victoria Day）\n国家/地区：加
- 拿大\n说明：加拿大联邦假日
-CATEGORIES:加拿大
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-7dbb3dd8572130a0@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270531
-DTEND;VALUE=DATE:20270601
-SUMMARY:春季银行假日(英)
-DESCRIPTION:节日：春季银行假日（Spring Bank Holiday）\n国家/
- 地区：英国（英格兰及威尔士）\n说明：英国银行假日（
- 5月最后一个星期一）
-CATEGORIES:英国
+SUMMARY:卫塞节
+DESCRIPTION:卫塞节 / Vesak Day\n联合国承认的佛教重大节日，
+ 纪念佛陀诞生、成道与涅槃（新加坡、泰国、斯里兰卡
+ 等法定假日）。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1962,69 +689,8 @@ DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:阵亡将士纪念日(美)
 DESCRIPTION:节日：阵亡将士纪念日（Memorial Day）\n国家/地区
- ：美国\n说明：美国联邦假日（5月最后一个星期一）
-CATEGORIES:美国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-42252905893e68b3@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270606
-DTEND;VALUE=DATE:20270607
-SUMMARY:显忠日(韩)
-DESCRIPTION:节日：显忠日（현충일）\n国家/地区：韩国\n说
- 明：韩国公众假日（逢周日不另设补休）
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-4bacf786428f37f8@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270609
-DTEND;VALUE=DATE:20270610
-SUMMARY:端午节(港/台)
-DESCRIPTION:节日：端午节\n• 中国香港：中国香港公众假期
- \n• 中国台湾：中国台湾国定假日
-CATEGORIES:香港,台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-14d872eee671b115@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270615
-SUMMARY:国王诞辰日(澳)
-DESCRIPTION:节日：国王诞辰日（King's Birthday）\n国家/地区：
- 澳大利亚\n说明：澳大利亚大部分州公众假期（6月第二
- 个星期一）
-CATEGORIES:澳大利亚
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-935f0375a3289484@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270618
-DTEND;VALUE=DATE:20270619
-SUMMARY:六月节补休(美)
-DESCRIPTION:节日：六月节补休（Juneteenth Observed）\n国家/地
- 区：美国\n说明：美国联邦假日补休：6/19逢周六，周五
- 补休
-CATEGORIES:美国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-88685890c948e913@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270619
-DTEND;VALUE=DATE:20270620
-SUMMARY:六月节(美)
-DESCRIPTION:节日：六月节（Juneteenth）\n国家/地区：美国\n说
- 明：美国联邦假日：全国独立纪念日
+ ：美国\n说明：美国著名联邦假日（5月最后一个星期一
+ ）。
 CATEGORIES:美国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -2035,8 +701,8 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:父亲节
-DESCRIPTION:父亲节 / Father's Day\n国际常见父亲节（6月第三个
- 星期日）
+DESCRIPTION:父亲节 / Father's Day\n国际通行的父亲节（6月第三
+ 个星期日）。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -2048,92 +714,44 @@ DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:加拿大日(加)
 DESCRIPTION:节日：加拿大日（Canada Day）\n国家/地区：加拿
- 大\n说明：加拿大国庆日
+ 大\n说明：加拿大国庆日。
 CATEGORIES:加拿大
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-257bcdbc553fa2f1@siyancart.github.io
+UID:international-holidays-0a374fea5e160995@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
-SUMMARY:香港特别行政区成立纪念日(港)
-DESCRIPTION:节日：香港特别行政区成立纪念日\n国家/地区：
- 中国香港\n说明：中国香港公众假期
+SUMMARY:香港回归纪念日(港)
+DESCRIPTION:节日：香港回归纪念日\n国家/地区：中国香港\n
+ 说明：中国香港特别行政区成立纪念日（公众假期）。
 CATEGORIES:香港
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-28fe420ca108756b@siyancart.github.io
+UID:international-holidays-b8be4e9e849dbcd8@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
-SUMMARY:美国独立日(美)
-DESCRIPTION:节日：美国独立日（Independence Day）\n国家/地区
- ：美国\n说明：美国国庆日
+SUMMARY:独立日(美)
+DESCRIPTION:节日：独立日（Independence Day）\n国家/地区：美
+ 国\n说明：美国国庆日（7月4日）。
 CATEGORIES:美国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-c883b3849a603647@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270705
-DTEND;VALUE=DATE:20270706
-SUMMARY:独立日补休(美)
-DESCRIPTION:节日：独立日补休（Observed）\n国家/地区：美国\
- n说明：美国联邦假日补休：7/4逢周日，周一补休
-CATEGORIES:美国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-a7635acb7960ee66@siyancart.github.io
+UID:international-holidays-4c4f2a61b63874c4@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:法国国庆日(法)
-DESCRIPTION:节日：法国国庆日（巴士底日）\n国家/地区：法
- 国\n说明：法国公众假期：Fête nationale / Bastille Day
+DESCRIPTION:节日：法国国庆日（Bastille Day）\n国家/地区：法
+ 国\n说明：法国国庆日（巴士底日）。
 CATEGORIES:法国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-960eebee13371dd4@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270717
-DTEND;VALUE=DATE:20270718
-SUMMARY:制宪节(韩)
-DESCRIPTION:节日：制宪节（제헌절）\n国家/地区：韩国\n说
- 明：韩国法定公众假日
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-afad7b59e5ae9f0c@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270719
-DTEND;VALUE=DATE:20270720
-SUMMARY:制宪节补休(韩)
-DESCRIPTION:节日：制宪节补休（대체공휴일）\n国家/地区：
- 韩国\n说明：韩国：因7/17制宪节逢周六，周一补休
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-e6d3a319ad24b1b9@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270719
-DTEND;VALUE=DATE:20270720
-SUMMARY:海之日(日)
-DESCRIPTION:节日：海之日（海の日）\n国家/地区：日本\n说
- 明：日本国民祝日（7月第三个星期一）
-CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2144,20 +762,8 @@ DTSTART;VALUE=DATE:20270809
 DTEND;VALUE=DATE:20270810
 SUMMARY:新加坡国庆日(新)
 DESCRIPTION:节日：新加坡国庆日（National Day）\n国家/地区：
- 新加坡\n说明：新加坡国庆日
+ 新加坡\n说明：新加坡国庆日。
 CATEGORIES:新加坡
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-3fdc67f0edec2e6c@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270811
-DTEND;VALUE=DATE:20270812
-SUMMARY:山之日(日)
-DESCRIPTION:节日：山之日（山の日）\n国家/地区：日本\n说
- 明：日本国民祝日
-CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2168,202 +774,33 @@ DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:光复节(韩)
 DESCRIPTION:节日：光复节（광복절）\n国家/地区：韩国\n说
- 明：韩国国庆日
+ 明：韩国国庆日，纪念1945年独立光复。
 CATEGORIES:韩国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-949f984e250def53@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270815
-DTEND;VALUE=DATE:20270816
-SUMMARY:圣母升天节(法)
-DESCRIPTION:节日：圣母升天节（Assomption）\n国家/地区：法
- 国\n说明：法国公众假期
-CATEGORIES:法国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-68a38c46153c0c3d@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270816
-DTEND;VALUE=DATE:20270817
-SUMMARY:光复节补休(韩)
-DESCRIPTION:节日：光复节补休（대체공휴일）\n国家/地区：
- 韩国\n说明：韩国：因8/15逢周日，周一补休
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-9513ce5af07e031a@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270830
-DTEND;VALUE=DATE:20270831
-SUMMARY:夏季银行假日(英)
-DESCRIPTION:节日：夏季银行假日（Summer Bank Holiday）\n国家/
- 地区：英国（英格兰及威尔士）\n说明：英国（英格兰及
- 威尔士）银行假日
-CATEGORIES:英国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-1d707735d9d3a097@siyancart.github.io
+UID:international-holidays-6eeeae8531f647ed@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:北美劳工节(美/加)
 DESCRIPTION:节日：北美劳工节 / Labor Day\n• 美国：美国联邦
- 假日：Labor Day\n• 加拿大：加拿大联邦假日：Labour Day
+ 假日（9月第一个星期一）\n• 加拿大：加拿大联邦假日
+ （9月第一个星期一）
 CATEGORIES:美国,加拿大
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-148581cf26d8b960@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270914
-DTEND;VALUE=DATE:20270915
-SUMMARY:中秋连假(韩)
-DESCRIPTION:节日：中秋连假（추석 연휴）\n国家/地区：韩
- 国\n说明：韩国公众假日：秋夕连假（9/14–9/16）
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-84177ad3414b17da@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270915
-DTEND;VALUE=DATE:20270916
-SUMMARY:中秋节(韩/台)
-DESCRIPTION:节日：中秋节 / 秋夕（추석）\n• 韩国：韩国：
- 秋夕正日（추석）\n• 中国台湾：中国台湾：中秋节国
- 定假日
-CATEGORIES:韩国,台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-13c7b52660957ce2@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270917
-SUMMARY:中秋节翌日(港)
-DESCRIPTION:节日：中秋节翌日\n国家/地区：中国香港\n说明
- ：中国香港公众假期
-CATEGORIES:香港
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-8749b452efc7c719@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270916
-DTEND;VALUE=DATE:20270917
-SUMMARY:中秋连假(韩)
-DESCRIPTION:节日：中秋连假（추석 연휴）\n国家/地区：韩
- 国\n说明：韩国公众假日：秋夕连假
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-241465b21b246880@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270920
-DTEND;VALUE=DATE:20270921
-SUMMARY:敬老日(日)
-DESCRIPTION:节日：敬老日（敬老の日）\n国家/地区：日本\n
- 说明：日本国民祝日（9月第三个星期一）
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-eabe7bb8c3c712d3@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270923
-DTEND;VALUE=DATE:20270924
-SUMMARY:秋分日(日)
-DESCRIPTION:节日：秋分日（秋分の日）\n国家/地区：日本\n
- 说明：日本国民祝日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-4a4d333cb0a29073@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270928
-DTEND;VALUE=DATE:20270929
-SUMMARY:教师节(台)
-DESCRIPTION:节日：教师节（孔子诞辰纪念日）\n国家/地区：
- 中国台湾\n说明：中国台湾国定假日
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-9faad1f17be7c8a2@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271001
-DTEND;VALUE=DATE:20271002
-SUMMARY:国庆日(港)
-DESCRIPTION:节日：国庆日\n国家/地区：中国香港\n说明：中
- 国香港公众假期
-CATEGORIES:香港
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-c74aab1040298bc9@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271003
-DTEND;VALUE=DATE:20271004
-SUMMARY:开天节(韩)
-DESCRIPTION:节日：开天节（개천절）\n国家/地区：韩国\n说
- 明：韩国国庆日
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-cd7b0b20fc8ca6cf@siyancart.github.io
+UID:international-holidays-a825a374ee78e617@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271004
 SUMMARY:德国统一日(德)
-DESCRIPTION:节日：德国统一日（Tag der Deutschen Einheit）\n国家
- /地区：德国\n说明：德国国庆日
+DESCRIPTION:节日：德国统一日（German Unity Day）\n国家/地区
+ ：德国\n说明：德国国庆日，纪念1990年两德统一。
 CATEGORIES:德国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-2adb0cc27bc571c1@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271004
-DTEND;VALUE=DATE:20271005
-SUMMARY:开天节补休(韩)
-DESCRIPTION:节日：开天节补休（대체공휴일）\n国家/地区：
- 韩国\n说明：韩国：因10/3逢周日，周一补休
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-2f8b208fe0eb8ba4@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271008
-DTEND;VALUE=DATE:20271009
-SUMMARY:重阳节(港)
-DESCRIPTION:节日：重阳节\n国家/地区：中国香港\n说明：中
- 国香港公众假期
-CATEGORIES:香港
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2374,32 +811,8 @@ DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
 SUMMARY:韩文日(韩)
 DESCRIPTION:节日：韩文日（한글날）\n国家/地区：韩国\n说
- 明：韩国国庆日
+ 明：韩国著名国庆日，纪念训民正音颁布。
 CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-55576f325cfecbfa@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271010
-DTEND;VALUE=DATE:20271011
-SUMMARY:双十节(台)
-DESCRIPTION:节日：双十节\n国家/地区：中国台湾\n说明：中
- 国台湾法定假日
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-711e57027ffc6ae0@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271011
-DTEND;VALUE=DATE:20271012
-SUMMARY:体育日(日)
-DESCRIPTION:节日：体育日（スポーツの日）\n国家/地区：日
- 本\n说明：日本国民祝日
-CATEGORIES:日本
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2410,116 +823,31 @@ DTSTART;VALUE=DATE:20271011
 DTEND;VALUE=DATE:20271012
 SUMMARY:加拿大感恩节(加)
 DESCRIPTION:节日：加拿大感恩节（Thanksgiving）\n国家/地区：
- 加拿大\n说明：加拿大联邦假日
+ 加拿大\n说明：加拿大联邦假日（10月第二个星期一）。
 CATEGORIES:加拿大
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-5266ecd1ef4714b8@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271011
-DTEND;VALUE=DATE:20271012
-SUMMARY:双十节补假(台)
-DESCRIPTION:节日：双十节补假\n国家/地区：中国台湾\n说明
- ：中国台湾：10/10逢周日，周一补假
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-5a3adb88298d0193@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271011
-DTEND;VALUE=DATE:20271012
-SUMMARY:哥伦布日(美)
-DESCRIPTION:节日：哥伦布日 / 原住民日\n国家/地区：美国\n
- 说明：美国联邦假日：Columbus Day
-CATEGORIES:美国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-1de4b2558a0a22b9@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271011
-DTEND;VALUE=DATE:20271012
-SUMMARY:韩文日补休(韩)
-DESCRIPTION:节日：韩文日补休（대체공휴일）\n国家/地区：
- 韩国\n说明：韩国：因10/9韩文日逢周六，周一补休
-CATEGORIES:韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-2a2e9e8aa3841bb4@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271025
-DTEND;VALUE=DATE:20271026
-SUMMARY:台湾光复节(台)
-DESCRIPTION:节日：台湾光复节\n国家/地区：中国台湾\n说明
- ：中国台湾国定假日
-CATEGORIES:台湾
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-2febe484e20abb0d@siyancart.github.io
+UID:international-holidays-9e3027cbcd736ee0@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271029
-SUMMARY:屠妖节(新)
-DESCRIPTION:节日：屠妖节（Deepavali）\n国家/地区：新加坡\n
- 说明：新加坡公众假期：印度排灯节
-CATEGORIES:新加坡
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-a816d5a61af54802@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271031
-DTEND;VALUE=DATE:20271101
-SUMMARY:万圣节前夜
-DESCRIPTION:万圣节前夜 / Halloween\n欧美传统万圣节
+SUMMARY:排灯节
+DESCRIPTION:排灯节 / Diwali\n印度及东南亚最著名的传统“光
+ 明节”（印度、新加坡、马来西亚等重要节日）。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-21185904fbb88bae@siyancart.github.io
+UID:international-holidays-bd4e19a76840e52f@siyancart.github.io
 DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271101
-DTEND;VALUE=DATE:20271102
-SUMMARY:诸圣节(法)
-DESCRIPTION:节日：诸圣节（Toussaint）\n国家/地区：法国\n说
- 明：法国公众假期
-CATEGORIES:法国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-7e4d6884562c9bd0@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271103
-DTEND;VALUE=DATE:20271104
-SUMMARY:文化日(日)
-DESCRIPTION:节日：文化日（文化の日）\n国家/地区：日本\n
- 说明：日本国民祝日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-4d71c6656d4dca8a@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271107
-DTEND;VALUE=DATE:20271108
-SUMMARY:夏令时结束(美)
-DESCRIPTION:节日：夏令时结束（恢复冬令时）\n国家/地区：
- 美国\n说明：美国及加拿大结束夏令时（时钟拨慢1小时
- ）
-CATEGORIES:美国
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:万圣节
+DESCRIPTION:万圣节 / Halloween\n欧美著名万圣节前夜。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2528,34 +856,24 @@ UID:international-holidays-043f12baefd53120@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
-SUMMARY:退伍军人节(美/加/法)
-DESCRIPTION:节日：退伍军人节 / 停战纪念日\n• 美国：美国
- ：Veterans Day\n• 加拿大：加拿大：Remembrance Day\n• 法国
- ：法国：Armistice 1918
-CATEGORIES:美国,加拿大,法国
+SUMMARY:停战纪念日(美/法/加)
+DESCRIPTION:节日：停战纪念日 / 退伍军人节\n• 美国：美国
+ ：Veterans Day（退伍军人节）\n• 法国：法国：Armistice 1918
+ （一战停战日）\n• 加拿大：加拿大：Remembrance Day（阵
+ 亡将士纪念日）
+CATEGORIES:美国,法国,加拿大
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-6a0f33c13d90b261@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271123
-DTEND;VALUE=DATE:20271124
-SUMMARY:勤劳感谢日(日)
-DESCRIPTION:节日：勤劳感谢日（勤労感謝の日）\n国家/地区
- ：日本\n说明：日本国民祝日
-CATEGORIES:日本
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-b0546175d1a2218c@siyancart.github.io
+UID:international-holidays-1d8768b77b66cdb9@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
-SUMMARY:美国感恩节(美)
-DESCRIPTION:节日：美国感恩节（Thanksgiving）\n国家/地区：美
- 国\n说明：美国联邦假日（11月第四个星期四）
+SUMMARY:感恩节(美)
+DESCRIPTION:节日：感恩节（Thanksgiving）\n国家/地区：美国\n
+ 说明：美国最著名的传统家庭大节（11月第四个星期四）
+ 。
 CATEGORIES:美国
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -2566,8 +884,8 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:黑色星期五
-DESCRIPTION:黑色星期五 / Black Friday\n美国感恩节次日，欧美
- 年度购物季开启
+DESCRIPTION:黑色星期五 / Black Friday\n美国感恩节次日，全球
+ 知名的年度购物季开启日。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -2578,65 +896,32 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271225
 SUMMARY:平安夜
-DESCRIPTION:平安夜 / Christmas Eve\n圣诞节前夕（同日美国圣诞
- 节联邦补休、中国台湾行宪纪念日补假）
+DESCRIPTION:平安夜 / Christmas Eve\n圣诞节前夕。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-df0cf17b932437bb@siyancart.github.io
+UID:international-holidays-0b228a9aec3525e2@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
-SUMMARY:圣诞节(美/英/韩/新/港/台/德/法/加/澳)
-DESCRIPTION:节日：圣诞节 / Christmas Day\n欧美及亚太主要国家
- 与地区公众假期（中国台湾同日为行宪纪念日）\n涵盖国
- 家/地区：美国、英国（英格兰及威尔士）、韩国、新加
- 坡、中国香港、中国台湾、德国、法国、加拿大、澳大
- 利亚
-CATEGORIES:美国,英国,韩国,新加坡,香港
+SUMMARY:圣诞节
+DESCRIPTION:圣诞节 / Christmas Day\n欧美及全球众多国家与地区
+ 最重要的传统大节与公众假期。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:international-holidays-17486de0439da7af@siyancart.github.io
+UID:international-holidays-d9323677dc4a0bcf@siyancart.github.io
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271226
 DTEND;VALUE=DATE:20271227
-SUMMARY:节礼日(英/德/加/澳)
-DESCRIPTION:节日：节礼日 / Boxing Day\n• 英国（英格兰及威
- 尔士）：英国：Boxing Day（12/27–28补休）\n• 德国：德国
- ：Zweiter Weihnachtsfeiertag\n• 加拿大：加拿大：Boxing Day\n•
-  澳大利亚：澳大利亚：Boxing Day
-CATEGORIES:英国,德国,加拿大,澳大利亚
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-da92c0506e1d729e@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271227
-DTEND;VALUE=DATE:20271228
-SUMMARY:圣诞节补假(英/港/韩)
-DESCRIPTION:节日：圣诞节补假\n• 英国（英格兰及威尔士）
- ：英国：Christmas Day substitute\n• 中国香港：中国香港：
- 圣诞节后第一个周日\n• 韩国：韩国：圣诞节代替公休
- 日
-CATEGORIES:英国,香港,韩国
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:international-holidays-9839010b5c998f31@siyancart.github.io
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20271228
-DTEND;VALUE=DATE:20271229
-SUMMARY:节礼日补假(英)
-DESCRIPTION:节日：节礼日补假（Substitute）\n国家/地区：英
- 国（英格兰及威尔士）\n说明：英国（英格兰及威尔士）
- 银行假日补休
-CATEGORIES:英国
+SUMMARY:节礼日
+DESCRIPTION:节礼日 / Boxing Day\n英国、加拿大、澳大利亚、中
+ 国香港、德国等国家与地区圣诞节次日公众假期。
+CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -2646,8 +931,7 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
 SUMMARY:跨年夜
-DESCRIPTION:跨年夜 / New Year's Eve\n公历岁末迎新夜（同日美
- 国与台湾2028元旦补假）
+DESCRIPTION:跨年夜 / New Year's Eve\n公历岁末迎新夜。
 CATEGORIES:国际通用
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
