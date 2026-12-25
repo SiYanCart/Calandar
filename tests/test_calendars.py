@@ -154,36 +154,48 @@ class TestGeneratedCalendars(unittest.TestCase):
         self.assertEqual(work_2026, ["20260104", "20260214", "20260228", "20260509", "20260920", "20261010"])
         self.assertEqual(work_2027, ["20270131", "20270214", "20270508", "20270926", "20271009"])
 
-    def test_china_observances_no_prefixes_and_exact_dates(self) -> None:
+    def test_china_observances_deduplicated_against_apple_builtin(self) -> None:
         _, events = parse_events(CALENDARS_DIR / "china-observances.ics")
 
         forbidden_prefixes = ("节气·", "传统·", "数九·", "三伏·", "农历·", "休·", "班·")
+        apple_builtin_items = {
+            # 24 solar terms
+            "小寒", "大寒", "立春", "雨水", "惊蛰", "春分", "清明", "谷雨",
+            "立夏", "小满", "芒种", "夏至", "小暑", "大暑", "立秋", "处暑",
+            "白露", "秋分", "寒露", "霜降", "立冬", "小雪", "大雪", "冬至",
+            # 8 Gregorian + 9 lunar festivals in Apple's cn_zh.ics + overlapping lunar phase names
+            "元旦", "妇女节", "劳动节", "青年节", "儿童节", "建党节", "建军节", "国庆节",
+            "除夕", "春节", "正月初一", "正月初二", "正月初三", "正月十五",
+            "元宵节", "端午节", "七夕节", "中秋节", "八月十五", "重阳节",
+        }
         for ev in events:
             for prefix in forbidden_prefixes:
                 self.assertFalse(
                     ev["SUMMARY"].startswith(prefix),
                     f"Unexpected prefix {prefix!r} in {ev['SUMMARY']!r}",
                 )
-
-        solar_terms = [ev for ev in events if ev.get("CATEGORIES") == "二十四节气"]
-        self.assertEqual(len(solar_terms), 48)
+            self.assertNotIn(
+                ev["SUMMARY"],
+                apple_builtin_items,
+                f"Overlaps with Apple built-in cn_zh.ics: {ev['SUMMARY']!r}",
+            )
 
         summary_by_date: Dict[str, List[str]] = {}
         for ev in events:
             summary_by_date.setdefault(ev["DTSTART;VALUE=DATE"], []).append(ev["SUMMARY"])
 
-        self.assertIn("立春", summary_by_date["20260204"])
-        self.assertIn("冬至", summary_by_date["20261222"])
-        self.assertIn("立春", summary_by_date["20270204"])
-        self.assertIn("春分", summary_by_date["20270321"])
-        self.assertIn("元宵节", summary_by_date["20260303"])
-        self.assertIn("元宵节", summary_by_date["20270220"])
-        self.assertIn("七夕节", summary_by_date["20260819"])
-        self.assertIn("重阳节", summary_by_date["20261018"])
-        self.assertIn("重阳节", summary_by_date["20271008"])
+        # Complementary traditional festivals, Sanfu, Shujiu, and domestic observances remain present
+        self.assertIn("腊八节", summary_by_date["20260126"])
+        self.assertIn("北方小年", summary_by_date["20260210"])
+        self.assertIn("南方小年", summary_by_date["20270131"])
+        self.assertIn("龙抬头", summary_by_date["20260320"])
+        self.assertIn("寒食节", summary_by_date["20260404"])
+        self.assertIn("中元节", summary_by_date["20260827"])
         self.assertIn("初伏", summary_by_date["20260715"])
         self.assertIn("初伏", summary_by_date["20270720"])
         self.assertIn("七九", summary_by_date["20270214"])
+        self.assertIn("教师节", summary_by_date["20260910"])
+        self.assertIn("国家公祭日", summary_by_date["20271213"])
 
     def test_international_holidays_key_dates(self) -> None:
         _, events = parse_events(CALENDARS_DIR / "international-holidays.ics")
