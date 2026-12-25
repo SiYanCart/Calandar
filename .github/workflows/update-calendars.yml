@@ -1,0 +1,58 @@
+name: Update & Validate Calendars
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - ".github/workflows/update-calendars.yml"
+  schedule:
+    # Monthly check on the 1st at 02:00 UTC (10:00 Beijing Time)
+    - cron: "0 2 1 * *"
+    # Extra mid-November check right after China's State Council announces next year's holidays
+    - cron: "0 2 10 11 *"
+  workflow_dispatch:
+    inputs:
+      fetch_future_cn:
+        description: "Check upstream for newly announced future China holidays (e.g. 2028+)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check for newly announced future China holidays
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.fetch_future_cn)
+        run: python3 scripts/fetch_cn_holidays.py
+
+      - name: Generate ICS calendars and subscription page
+        run: python3 scripts/generate_calendars.py
+
+      - name: Run calendar validation tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Commit updated calendars if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ calendars/ docs/
+          if git diff --cached --quiet; then
+            echo "No calendar changes detected."
+          else
+            git commit -m "chore(calendars): auto-update generated ICS files"
+            git push
+          fi

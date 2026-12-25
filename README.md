@@ -1,0 +1,131 @@
+# iPhone 日历订阅仓库（SiYanCart/Calandar）
+
+基于 GitHub 托管与自动更新的 **iPhone / macOS 日历（`.ics`）订阅套件**，将不同类别的日期拆分为 **4 个独立日历**，方便在 iPhone「日历」中分别开关、设置不同颜色与提醒。
+
+当前已完整覆盖 **2026–2027 年**（云南大学校历覆盖 2025–2026 春季及 2026–2027 全学年），并配置了 **GitHub Actions** 定期自动检查与重新生成。
+
+---
+
+## 订阅链接一览（4 个独立日历）
+
+| 日历名称 | 默认配色 | 覆盖内容 | 日程数 | iPhone 订阅链接（Raw HTTPS） |
+| --- | --- | --- | ---: | --- |
+| **中国法定节假日（含调休）** | `#E53935` 红 | 国务院办公厅 2026–2027 官方放假（`休·`）与调休补班（`班·`） | 73 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/china-holidays.ics` |
+| **国内非放假日期** | `#2E7D32` 绿 | 二十四节气（含精确北京时间交节时刻）、传统民俗节、农历初一/十五、数九与三伏、国内重要纪念日 | 188 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/china-observances.ics` |
+| **国际节假日** | `#1E88E5` 蓝 | 美、英、日、韩、新加坡、中国香港、中国台湾、德、法、加、澳及欧美/国际通用节日（同日多国自动合并） | 215 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/international-holidays.ics` |
+| **云南大学校历** | `#8E24AA` 紫 | 2025–2026 春季 & 2026–2027 秋/春学期教学周次、注册/开学、军训/研学、缓考、运动会、期末考与寒暑假 | 89 | `https://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/ynu-calendar.ics` |
+
+> **Safari 一键唤起订阅（`webcal://`）**：将上方任意链接开头的 `https://` 替换为 `webcal://`，在 iPhone Safari 中打开即可直接弹出系统日历订阅窗口：
+> - `webcal://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/china-holidays.ics`
+> - `webcal://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/china-observances.ics`
+> - `webcal://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/international-holidays.ics`
+> - `webcal://raw.githubusercontent.com/SiYanCart/Calandar/main/calendars/ynu-calendar.ics`
+
+---
+
+## iPhone 订阅步骤
+
+### 方式一：日历 App 直接添加（最推荐，iOS 17 / 18+）
+
+1. 复制上方任意一个 `https://raw.githubusercontent.com/.../*.ics` 链接。
+2. 打开 iPhone **日历** App → 点击底部 **日历** → 左下角 **添加日历** → **添加订阅日历**。
+3. 粘贴链接并点击 **订阅**。
+4. 重复上述步骤添加其余日历；点击每个日历右侧的 **ⓘ**，可自定义颜色、关闭提醒，或选择是否移除附件/提醒。
+
+### 方式二：通过「设置」添加
+
+1. 打开 **设置 → App → 日历 → 账户 → 添加账户 → 其他 → 添加已订阅的日历**。
+2. 在「服务器」栏粘贴 `.ics` 链接，点击 **下一步 → 存储**。
+
+### 方式三：开启 GitHub Pages 一键订阅导航页（可选）
+
+仓库已自动生成移动端适配的订阅首页 [`docs/index.html`](docs/index.html)。如需启用网页版一键点击订阅：
+1. 在 GitHub 仓库打开 **Settings → Pages**。
+2. **Source** 选择 `Deploy from a branch`，Branch 选择 `main`，目录选择 `/docs`，点击 **Save**。
+3. 启用后在 iPhone Safari 访问 `https://siyancart.github.io/Calandar/` 即可一键点击订阅全部 4 个日历。
+
+---
+
+## 日历内容详情
+
+### 1. 中国法定节假日（含调休）
+
+依据国务院办公厅官方通知（`国办发明电〔2025〕7号`、`国办发明电〔2026〕10号`）：
+
+| 节日 | 2026 年放假与调休 | 2027 年放假与调休 |
+| --- | --- | --- |
+| 元旦 | 1/1–1/3 放假（3天）；**1/4（周日）补班** | 1/1–1/3 放假（3天） |
+| 春节 | 2/15–2/23 放假（9天）；**2/14、2/28 补班** | 2/5–2/13 放假（9天）；**1/31、2/14 补班** |
+| 清明节 | 4/4–4/6 放假（3天） | 4/3–4/5 放假（3天） |
+| 劳动节 | 5/1–5/5 放假（5天）；**5/9（周六）补班** | 5/1–5/5 放假（5天）；**5/8（周六）补班** |
+| 端午节 | 6/19–6/21 放假（3天） | 6/9 放假（1天） |
+| 中秋节 | 9/25–9/27 放假（3天） | 9/15 放假（1天） |
+| 国庆节 | 10/1–10/7 放假（7天）；**9/20、10/10 补班** | 10/1–10/7 放假（7天）；**9/26、10/9 补班** |
+
+### 2. 国内非放假日期（`china-observances.ics`）
+
+- **二十四节气**：精确至北京时间（UTC+8）交节时刻，2026–2027 年使用香港天文台 / 台湾中央气象署官方天文历核对，后续年份由纯 Python 天文算法自动推算。
+- **传统民俗节日**：腊八节、北方小年、南方小年、破五、元宵节、龙抬头、上巳节、寒食节、浴佛节（佛诞）、七夕节、中元节、重阳节、寒衣节、下元节。
+- **数九与三伏**：一九至九九（自冬至起算）、初伏/中伏/末伏/出伏（2026 年三伏 40 天，2027 年三伏 30 天）。
+- **农历初一 / 十五**：全年农历朔望节点（与同日传统节日自动去重避免重复刷屏）。
+- **国内非放假纪念日**：妇女节、植树节、消费者权益日、国家安全教育日、中国航天日、五四青年节、儿童节、建党节、建军节、全民健身日、中国医师节、抗战胜利纪念日、教师节、烈士纪念日、中国记者节、全国消防日、国家宪法日、国家公祭日、全国助残日等。
+
+### 3. 国际节假日（`international-holidays.ics`）
+
+涵盖以下常见国家/地区 2026–2027 官方公众假期（含补假/代替公休日）及国际通用节日，**同日多地共享节日（如元旦、耶稣受难日、圣诞节等）自动合并为单条日程**，减少日历刷屏：
+
+- 🇺🇸 美国（联邦假日 + 夏令时切换）
+- 🇬🇧 英国（英格兰及威尔士银行假日）
+- 🇯🇵 日本（内阁府国民祝日 + 振替休日 + 2026 白银周国民休日）
+- 🇰🇷 韩国（含春节/中秋连假及全部代替公休日）
+- 🇸🇬 新加坡（含开斋节、哈芝节、卫塞节、屠妖节及补假）
+- 🇭🇰 中国香港（港府宪报公众假期及补假）
+- 🇹🇼 中国台湾（官方行政机关办公日历表，含补假）
+- 🇩🇪 德国 / 🇫🇷 法国 / 🇨🇦 加拿大 / 🇦🇺 澳大利亚 代表性全国假日
+- 🌍 国际/欧美通用节日（情人节、愚人节、复活节、世界地球日、母亲节、父亲节、万圣节、黑色星期五、平安夜、跨年夜）
+
+### 4. 云南大学校历（`ynu-calendar.ics`）
+
+依据云南大学官网发布的《2026–2027学年校历》及 2025–2026 春季学期官方节点整理：
+
+- **2025–2026 春季学期**：2026-01-19 寒假开始 → 2/28–3/1 注册 → 3/2 正式上课（第1–20周）→ 7/6–7/19 期末考 → 7/20 暑假开始。
+- **2026–2027 第一学期（秋季）**：2026-08-26 教职工收假 → 8/27–8/30 缓考/新生报到/老生注册 → 8/31 正式上课（25级研学实践 2 周、26级新生军训 3 周）→ 10/29–10/30 运动会暨秋季校园超越赛 → 2027-01-04–01-17 期末考 → 2027-01-18 寒假开始。
+- **2026–2027 第二学期（春季）**：2027-02-18 教职工收假 → 2/18–2/21 缓考与学生注册 → 2/22 正式上课（25/26级研学实践 2 周）→ 4/16 春季校园超越赛 → 6/28–7/11 期末考 → 7/12 暑假开始。
+- 每周一自动标注教学周次（并在备注附带 **呈贡校区 / 东陆校区作息时间表**）。
+
+---
+
+## 目录结构与后续维护
+
+```text
+├── calendars/                  # 生成的 4 个最终 .ics 订阅文件
+├── docs/                       # GitHub Pages 订阅导航页及 .ics 副本
+├── data/                       # 结构化 JSON 源数据（修改这里即可更新）
+│   ├── china_holidays.json
+│   ├── china_observances.json
+│   ├── international_holidays.json
+│   └── ynu_calendar.json
+├── scripts/
+│   ├── astronomy.py            # 纯 Python 二十四节气/数九/三伏计算
+│   ├── chinese_lunar.py        # 纯 Python 1900–2100 农历转换
+│   ├── ics_writer.py           # 严格 RFC 5545 + iOS 日历 ICS 输出
+│   ├── fetch_cn_holidays.py    # 自动拉取未来年份中国法定假日安排
+│   └── generate_calendars.py   # 一键生成全部 4 个 .ics 与 docs/index.html
+├── tests/
+│   └── test_calendars.py       # 自动化规范与日期校验测试
+└── .github/workflows/
+    └── update-calendars.yml    # GitHub Actions 定期自动更新工作流
+```
+
+### 本地生成与验证（零第三方依赖，仅需 Python 3.10+）
+
+```bash
+python3 scripts/generate_calendars.py
+python3 -m unittest discover -s tests -v
+```
+
+### 后续年度更新方式
+
+1. **中国法定假日与节气**：GitHub Actions 每月 1 日及每年 11 月 10 日会自动运行，检测到 2028+ 年新公告后会自动同步并提交更新；也可随时编辑 `data/china_holidays.json` 并推送，Action 会自动重新生成 `.ics`。
+2. **云南大学校历**：每年夏季云南大学官网发布新学年校历 PDF 后，在 `data/ynu_calendar.json` 的 `semesters` 数组中追加新学期条目并提交，iPhone 日历会在下次自动刷新时同步最新校历。
+3. **国际节假日**：在 `data/international_holidays.json` 中追加新年份条目后推送即可自动更新。
